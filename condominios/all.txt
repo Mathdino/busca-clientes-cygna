@@ -1,0 +1,600 @@
+599
+Guarulhos|Condo Avanti Guarulhos|Condominium complex|Condo Avanti Guarulhos - R. Claudino Barbosa, 492 - Apto 74-A - Macedo, Guarulhos - SP, 07|(11) 2229-8385
+Guarulhos|Market Gru Mercado inteligente para condomínios|Market|Market Gru Mercado inteligente para condomínios - R. Soldado Jair da Silva Tavares - Guaru|(11) 94540-7160
+Guarulhos|Market4u Guarulhos Mercados para Condomínios|Supermarket|Market4u Guarulhos Mercados para Condomínios - R. Coração de Jesus, 246 - Cidade Parque Al|(11) 98942-7521
+Guarulhos|Condomínio Residencial Lisboa|Condominium complex|Condomínio Residencial Lisboa - R. Tavares, 43 - Macedo, Guarulhos - SP, 07113-110|(11) 2479-4099
+Guarulhos|Recomendô mini market|Condominium complex|Recomendô mini market - Rua Driades, 180 - São Miguel Paulista, São Paulo - SP, 08040-010|(11) 94564-9691
+Guarulhos|Conquista Guarulhos|Apartment complex|Conquista Guarulhos - R. Júlio Fernandes, 80 - Jardim Imperador, Guarulhos - SP, 07072-103|(11) 4252-2616
+Guarulhos|Condomínio Essence 57|Condominium complex|Condomínio Essence 57 - R. Dr. Miguel Viêira Ferreira, 57 - Jardim Zaira, Guarulhos - SP, |
+Guarulhos|Residencial Otimus|Condominium complex|Residencial Otimus - Rua Madame Curie, 1134 - Picanço, Guarulhos - SP, 07093-040|
+Guarulhos|Supermercado Mini Preço|Supermarket|Supermercado Mini Preço - Av. Armando Bei, 1493 - Vila Nova Bonsucesso, Guarulhos - SP, 07|
+Guarulhos|Plugn market|Market|Plugn market - R. São Maurício, 46 - Vila Galvão, Guarulhos - SP, 07073-000|(11) 94794-3563
+Guarulhos|Mini Mercado Nogueirão|Market|Mini Mercado Nogueirão - R. Domingos de Abreu, 298A - Jardim Vila Galvao, Guarulhos - SP, |
+Guarulhos|Yesymart Mercado Autônomo|Market|Yesymart Mercado Autônomo - R. Ibirama, 112 - Jardim do Papai, Guarulhos - SP, 07074-190|(11) 93036-0483
+Guarulhos|Market4U Unidade Tramway|Market|Market4U Unidade Tramway - R. do Tramway, 268 - Parada Inglesa, São Paulo - SP, 02303-080|(18) 98118-6463
+Guarulhos|Market4u São Paulo Mercados para Condomínios (franqueado)|Market|Market4u São Paulo Mercados para Condomínios (franqueado) - R. Eugênio de Freitas, 525 - V|(11) 94862-3000
+Guarulhos|Market 4u|Market|Market 4u - R. Paulo de Avelar - Vila Dom Pedro II, São Paulo - SP, 02243-010|
+Guarulhos|Market4u Condomínio Helbor Giardino|Market|Market4u Condomínio Helbor Giardino - R. Jacofer, 140 - térreo - Jardim Pereira Leite, São|(11) 2667-5811
+Guarulhos|Empório Guarulhos|Market|Empório Guarulhos - R. Elias Acras, 340 - Vila Sao Jorge, Guarulhos - SP, 07114-370|(11) 4307-3699
+Guarulhos|Mercadinho Kami|Supermarket|Mercadinho Kami - Av. Emílio Ribas, 734 - Vila Tijuco, Guarulhos - SP, 07020-010|(11) 2656-2170
+Guarulhos|Fonte Nova Supermercado - Bom Clima|Grocery store|Fonte Nova Supermercado - Bom Clima - Av. Mariana Ubaldina do Espírito Santo, 436 - Macedo|(11) 2401-9912
+Guarulhos|Mercadinho Tieko|Market|Mercadinho Tieko - R. Cônego Valadão, 1125 - Vila Augusta, Guarulhos - SP, 07040-000|(11) 2421-3840
+Guarulhos|Mini Mercado Laguna|Supermarket|Mini Mercado Laguna - R. Padre Celestino, 40 - Centro, Guarulhos - SP, 07013-100|(11) 2468-8875
+Guarulhos|Mercadão Pet Guarulhos|Reptile store|Mercadão Pet Guarulhos - Av. Emílio Ribas, 1598 - Jardim Vila Galvao, Guarulhos - SP, 0705|(11) 2447-1952
+Guarulhos|Mobly Guarulhos Dutra Outlet|Furniture store|Mobly Guarulhos Dutra Outlet - Rua Lídio Francisco de Santana, 135 Mobly Dutra, R. Lídio F|(11) 4420-1944
+Guarulhos|Sítio Verde Hortifruti - Jardim Zaira|Market|Sítio Verde Hortifruti - Jardim Zaira - Av. Onze de Agosto, 256 - Jardim Zaira, Guarulhos |(11) 2408-8008
+Guarulhos|Dream Guarulhos|Apartment complex|Dream Guarulhos - R. Nadir, 85 - Gopouva, Guarulhos - SP, 07020-201|(11) 3198-7555
+Guarulhos|Premium Guarulhos|Condominium complex|Premium Guarulhos - R. Consul Orestes Corrêa, 77 - Macedo, Guarulhos - SP, 07197-040|
+Guarulhos|Condomínio Alegria Guarulhos|Condominium complex|Condomínio Alegria Guarulhos - R. Antônio Gomes, 135 - Vila Santo Antonio, Guarulhos - SP,|(11) 2382-1006
+Guarulhos|Chama Supermercados - Guarulhos Centro|Grocery store|Chama Supermercados - Guarulhos Centro - Av. Monteiro Lobato, 348 - Vila das Palmeiras, Gu|0800 770 2501
+Guarulhos|Supermercados Nagumo - Anel Viário|Supermarket|Supermercados Nagumo - Anel Viário - Av. Pres. Humberto de Alencar Castelo Branco, 3413 - |(11) 5468-0157
+Guarulhos|Condominio Spazio Guarulhos|Condominium complex|Condominio Spazio Guarulhos - R. Harry Símonsen, 248 - Vila das Palmeiras, Guarulhos - SP,|
+Guarulhos|Sonda Supermercados - Vila Galvão|Supermarket|Sonda Supermercados - Vila Galvão - Av. Dr. Timóteo Penteado, 4255 - Vila Galvão, Guarulho|(11) 2588-0500
+Guarulhos|Marval Electrical Material|Electrical supply stor|Marval Electrical Material - Av. Otávio Braga de Mesquita, 813 - Vila Nossa Sra. de Fatima|(11) 2087-7244
+Guarulhos|Everyday Residencial Club|Apartment complex|Everyday Residencial Club - Praça Cap. Alberto Mendes Júnior, 71 - Centro, Guarulhos - SP,|(11) 3198-7555
+Guarulhos|Daiso Japan - Centro de Guarulhos|Japanese grocery store|Daiso Japan - Centro de Guarulhos - R. Dom Pedro II, 61 - Centro, Guarulhos - SP, 07011-00|(11) 2409-7275
+Guarulhos|Inside Guarulhos|Condominium complex|Inside Guarulhos - R. Dr. José Maurício de Oliveira, 19 - Gopouva, Guarulhos - SP, 07092-1|(11) 2475-3150
+Guarulhos|Joli Construction Materials|Building materials sto|Joli Construction Materials - Av. Monteiro Lobato, 1477 - Jardim Kida, Guarulhos - SP, 071|(11) 2955-1000
+Guarulhos|Condomínio Isla Lago dos Patos|Condominium complex|Condomínio Isla Lago dos Patos - R. São Manoel, 57 - Vila Galvão, Guarulhos - SP, 07073-01|(11) 2459-0305
+Guarulhos|mini Mercado San Diego|Supermarket|mini Mercado San Diego - Av. Caetano Zamataro, 65 - Vila Zamataro, Guarulhos - SP, 07032-0|(11) 96863-9921
+Guarulhos|Auto Posto Super Muffato Guarulhos|Supermarket|Auto Posto Super Muffato Guarulhos - R. Carlos Leal Evans, 252 - Jardim Santa Francisca, G|(11) 3513-7910
+Guarulhos|Market in House | Honest Market|Market|Market in House | Honest Market - Rua Rio de Janeiro, 295 - Cidade Brasil, Guarulhos - SP,|(11) 97688-0156
+Guarulhos|Barbosa Supermarkets - Jd. Saint John|Supermarket|Barbosa Supermarkets - Jd. Saint John - Estr. Guarulhos-Nazaré, 3055 - São João, Guarulhos|(11) 2229-2900
+Guarulhos|Shaylon Mini Market|Supermarket|Shaylon Mini Market - Av. do Contôrno, 565 - Jardim Nova Cidade, Guarulhos - SP, 07252-175|
+Guarulhos|BARATINHO MIX|Market|BARATINHO MIX - R. Cap. Gabriel - Guarulhos, SP, 07011-010|(11) 96261-8630
+Guarulhos|Assaí Atacadista - Bosque Maia|Wholesaler|Assaí Atacadista - Bosque Maia - Av. Salgado Filho, 1301 - Centro, Guarulhos - SP, 07115-0|(11) 2475-4300
+Guarulhos|Juju Bazar - Centro Guarulhos|Bazar|Juju Bazar - Centro Guarulhos - R. Cap. Gabriel, 47 - Centro, Guarulhos - SP, 07011-010|(11) 2229-0837
+Guarulhos|Atacadão do Natural Guarulhos I|Health food store|Atacadão do Natural Guarulhos I - R. Luíz Faccini, 127 - Centro, Guarulhos - SP, 07110-000|(11) 99400-0575
+Guarulhos|Poli Shopping Guarulhos|Shopping mall|Poli Shopping Guarulhos - R. Dom Pedro II, 178 - Centro, Guarulhos - SP, 07011-003|(11) 2463-9360
+Guarulhos|Rico Games|Video game store|Rico Games - R. Sete de Setembro, 248 - Centro, Guarulhos - SP, 07011-020|(11) 2409-4821
+Guarulhos|Eskala - Guarulhos|Clothing store|Eskala - Guarulhos - R. Dom Pedro II, 151 - Centro, Guarulhos - SP, 07011-000|
+Guarulhos|Lojão do Brás|Clothing store|Estacionamento - Rua Dom Pedro II, 354, R. Padre Celestino, 82 - Centro, Guarulhos - SP, 0|(11) 2358-9249
+Guarulhos|Mega Outlet utlet Shopping Poli Guarulhos|Outlet mall|Estacionamento - Shopping Poli - Rua Dom Pedro II, 178 Loja 1 - Piso - Centro, Guarulhos -|(11) 94375-6695
+Guarulhos|Mercadinho Universo Verde|Supermarket|Mercadinho Universo Verde - R. Arminda de Lima, 176 - Centro, Guarulhos - SP, 07095-010|
+Guarulhos|Liquidae Guarulhos|Outlet store|Liquidae Guarulhos - R. Luiz Gama, 241 - Centro, Guarulhos - SP, 07010-050|(11) 4372-7588
+Guarulhos|Digilaser Comercial Eletrônica|Electronics store|Digilaser Comercial Eletrônica - Av. Monteiro Lobato, 247 - Centro, Guarulhos - SP, 07112-|(11) 2440-5936
+Guarulhos|Empório dos Cereais & Integrais|Health food store|Empório dos Cereais & Integrais - R. João Gonçalves, 250 - Centro, Guarulhos - SP, 07010-0|(11) 2441-0405
+Guarulhos|Loja Santa Marta Guarulhos|Religious goods store|Loja Santa Marta Guarulhos - R. Luiz Gama, 94A - Centro, Guarulhos - SP, 07010-050|(11) 95314-5040
+Guarulhos|Empório Bem Estar Brasil|Health food store|Empório Bem Estar Brasil - Rua Nossa Senhora Mãe dos homens, 196, R. Nossa Sra. Mãe dos Ho|(11) 2404-2082
+Guarulhos|Representative space Eudora|Cosmetics store|Representative space Eudora - R. Felício Marcondes, 174 - Centro, Guarulhos - SP, 07010-03|(11) 2229-6397
+Guarulhos|Saldao Guarulhos|Clothing store|Saldao Guarulhos - Av. Esperança, 52 - Centro, Guarulhos - SP, 07095-005|
+Guarulhos|Lojasmel Guarulhos - Loja de Variedades|Variety store|Lojasmel Guarulhos - Loja de Variedades - R. Dom Pedro II, 279 - Centro, Guarulhos - SP, 0|(11) 91484-1000
+Guarulhos|Perfumaria Azzumi - Guarulhos|Perfume store|Perfumaria Azzumi - Guarulhos - Av. Esperança, 74 - Centro, Guarulhos - SP, 07095-005|(11) 93466-8436
+Guarulhos|Condomínio Ventura Guarulhos|Apartment building|Condomínio Ventura Guarulhos - R. Utama, 130 - Centro, Guarulhos - SP, 07020-321|(11) 2600-0168
+Guarulhos|OXXO - UNG|Market|OXXO - UNG - R. Dr. Ramos de Azevedo, 216 - Centro, Guarulhos - SP, 07012-020|0800 747 6996
+Guarulhos|Bazaar Stationery Kyoto|Stationery store|Bazaar Stationery Kyoto - Av. Monteiro Lobato, 20 - Centro, Guarulhos - SP, 07011-003|(11) 2443-0327
+Guarulhos|Carrefour Hypermarket Guarulhos|Hypermarket|Carrefour Hypermarket Guarulhos - Av. Benjamin Harris Hunicutt, s/n - Vila Rio de Janeiro,|(11) 3004-2222
+Guarulhos|Residencial Adresse Guarulhos|Condominium complex|Residencial Adresse Guarulhos - R. João Rossi, 378 - Jardim Cocaia, Guarulhos - SP, 07130-|
+Guarulhos|Condomínio First Apto GRU|Townhouse complex|Condomínio First Apto GRU - R. José Mandotti, 43 - Vila Augusta, Guarulhos - SP, 07025-190|
+Guarulhos|OXXO - Dona Tecla|Market|OXXO - Dona Tecla - R. Dona Tecla, 329 - Jardim Flor da Montanha, Guarulhos - SP, 05443-00|0800 747 6996
+Guarulhos|Supermercados Nagumo - Jardim Cumbica 2|Supermarket|Supermercados Nagumo - Jardim Cumbica 2 - Caminho do Campo do Rincão, 254 - Jardim Cumbica|(11) 2413-1780
+Guarulhos|GRU Supermercados Loja 2 Guarulhos Cumbica|Supermarket|GRU Supermercados Loja 2 Guarulhos Cumbica - Av. Cap. Aviador Walter Ribeiro, 84 - Cumbica|(11) 2412-5166
+Guarulhos|Supermercados Nagumo - Jardim Cumbica|Supermarket|Supermercados Nagumo - Jardim Cumbica - Rua Porto Velho, 825 - Jardim Cumbica, Guarulhos -|(11) 2413-3370
+Guarulhos|Supermercado Sublime-Cumbica|Supermarket|Supermercado Sublime-Cumbica - Cumbica, Guarulhos - SP|(11) 2412-5166
+Guarulhos|Mercadinho Z-I- De Moura M.E.|Supermarket|Mercadinho Z-I- De Moura M.E. - Av. Monteiro, 624 - Cidade Industrial Satélite de São Paul|(11) 2481-4827
+Guarulhos|Mercado Servidão|Market|Mercado Servidão - R. Servidão, 138 - Jardim Ottawa, Guarulhos - SP, 07230-260|(11) 2303-1460
+Guarulhos|market4u Sede SP|Corporate office|market4u Sede SP - R. Carlo Carra, 244 - Vila Santa Catarina, São Paulo - SP, 04367-000|
+Guarulhos|Fila Outlet Só Marcas Guarulhos|Shoe store|Fila Outlet Só Marcas Guarulhos - Rod. Pres. Dutra, Km 222 - Jardim Santa Francisca, Guaru|(11) 95229-2189
+Guarulhos|Sonda Supermercados - Vila Barros|Supermarket|Sonda Supermercados - Vila Barros - Av. Otávio Braga de Mesquita, 1450 - Vila Barros, Guar|(11) 2086-5700
+Guarulhos|Mercadinho Vital Brasil|Market|Mercadinho Vital Brasil - R. Vital Brasil, 15 - Vila Nova Cumbica, Guarulhos - SP, 07231-0|(11) 2488-6676
+Guarulhos|Casa do Norte Cumbica|Market|Casa do Norte Cumbica - R. Mazagão, 240 - Cidade Jardim Cumbica, Guarulhos - SP, 07180-360|(11) 2085-6483
+Guarulhos|Mini Mercado Martins|Supermarket|Mini Mercado Martins - R. Índia, 19 - Jardim das Nacoes, Guarulhos - SP, 07183-356|
+Guarulhos|Assistência Autorizada - Outlet Eletrônicos|Electronics store|Assistência Autorizada - Outlet Eletrônicos - Av. Tiradentes, 669 - Jardim Guarulhos, Guar|(11) 2468-1931
+Guarulhos|adidas Outlet Store Guarulhos|Sportswear store|adidas Outlet Store Guarulhos - Rod. Pres. Dutra, 222 - Km 222 - Jardim Santa Francisca, G|(11) 3587-9553
+Guarulhos|Swift - Lopes Macedo Guarulhos|Butcher shop|Swift - Lopes Macedo Guarulhos - Rua: Claudino Barbosa, 970 - Macedo, Guarulhos - SP, 0711|0800 400 2892
+Guarulhos|Residencial Club Bom Clima|Condominium complex|Residencial Club Bom Clima - R. Orlando Biagi Angu, 306 - Macedo, Guarulhos - SP, 07197-09|
+Guarulhos|Santa Clara|Condominium complex|Santa Clara - Av. Maria Ricci Perrota - Vila Alzira, Guarulhos - SP, 07210-420|
+Guarulhos|Condominio Parque Bem Viver|Apartment complex|Condominio Parque Bem Viver - Av. Papa João Paulo I, 420 - Jardim Pres. Dutra, Guarulhos -|
+Guarulhos|Condomínio Parque Ventura Premium|Condominium complex|Condomínio Parque Ventura Premium - Av. Bartolomeu de Carlos, 675 - Jardim Flor da Montanh|(11) 4307-2636
+Guarulhos|Park Residence Guarulhos|Apartment complex|Park Residence Guarulhos - R. Dona Tecla, 230 - Jardim Flor da Montanha, Guarulhos - SP, 0|(11) 4574-5363
+Guarulhos|Akamine Mercado|Supermarket|Akamine Mercado - R. Dr. José Maurício de Oliveira, 384 - Gopouva, Guarulhos - SP, 07092-1|(11) 2468-0483
+Guarulhos|Mercado Vizinhança|Grocery store|Mercado Vizinhança - R. Dr. José Maurício de Oliveira, 380 - Gopouva, Guarulhos - SP, 0709|(11) 95290-1987
+Guarulhos|La Guapa Empanadas|Coffee store|La Guapa Empanadas - R. Josephina Mandotti, 307 - Jardim Maia, Guarulhos - SP, 07115-080|(11) 2443-4332
+Guarulhos|Ponto de Coleta Gopouva|Store|Ponto de Coleta Gopouva - Alameda Aída, 140 - Gopouva, Guarulhos - SP, 07092-050|(11) 94879-2679
+Guarulhos|Blessed Market - Mercado Abençoado|Grocery store|Blessed Market - Mercado Abençoado - R. das Palmeiras, 447 - Gopouva, Guarulhos - SP, 0702|(11) 95783-5640
+Guarulhos|Mercado Mila|Market|Mercado Mila - R. das Palmeiras, 447 - Gopouva, Guarulhos - SP, 07022-000|(11) 2421-4577
+Guarulhos|Santa Luzia Supermercado|Supermarket|Santa Luzia Supermercado - R. Mogi das Cruzes, 41 - Vila Gopouva, Guarulhos - SP, 07022-01|(11) 2229-8088
+Guarulhos|Supermercado Ponto Certo|Supermarket|Supermercado Ponto Certo - R. Catarina Manzoni, 133 - Gopouva, Guarulhos - SP, 07093-180|(11) 2937-1249
+Guarulhos|Fonte Nova Supermercados - Gopouva|Grocery store|Fonte Nova Supermercados - Gopouva - Alameda Yayá, 276 - Jardim Aida, Guarulhos - SP, 0706|(11) 2401-9910
+Guarulhos|Conjunto Residencial Campos de Gopouva|Condominium complex|Conjunto Residencial Campos de Gopouva - R. Três, 12 - Vila Leonor, Guarulhos - SP, 07024-|(11) 2408-7515
+Guarulhos|CONVENIÊNCIA GOPOUVA|Convenience store|Dentro do posto Shell V- Power - Av. Emílio Ribas, 1502 - Gopouva, Guarulhos - SP, 07050-0|(11) 2408-0113
+Guarulhos|Hortifruti Vila Augusta|Produce market|Hortifruti Vila Augusta - R. Cônego Valadão, 1180 - Gopouva, Guarulhos - SP, 07040-000|(11) 96268-9662
+Guarulhos|Mercearia do "Zé Português"|Market|Mercearia do "Zé Português" - R. das Palmeiras, 734 - Gopouva, Guarulhos - SP, 07022-000|
+Guarulhos|Mercearia e Quitanda Waurie|Market|Mercearia e Quitanda Waurie - Alameda Aída, 56 - Gopouva, Guarulhos - SP, 07092-050|(11) 2408-1735
+Guarulhos|Dia Supermercado|Supermarket|Dia Supermercado - R. Cônego Valadão, 1224 - Gopouva, Guarulhos - SP, 07040-000|0800 723 1470
+Guarulhos|Lopes Supermercados|Grocery store|Lopes Supermercados - R. Nossa Sra. Mãe dos Homens, 1258 - Vila Tijuco, Guarulhos - SP, 07|(11) 2087-0083
+Guarulhos|Swift - Vila Augusta|Butcher shop|Swift - Vila Augusta - Av. Guarulhos, 1510 - Gopouva, Guarulhos - SP, 07025-000|0800 400 2892
+Guarulhos|Bazar São Paulo|Gift shop|Bazar São Paulo - R. Cônego Valadão, 1236 - Gopouva, Guarulhos - SP, 07040-000|(11) 4215-3675
+Guarulhos|Bakery and Emporium Prado|Bakery|Bakery and Emporium Prado - R. Cônego Valadão, 511 - Gopouva, Guarulhos - SP, 07040-000|(11) 2229-6677
+Guarulhos|ELETROFERRO ELECTRIC IRON AND TOOLS|Tool store|ELETROFERRO ELECTRIC IRON AND TOOLS - Av. Guarulhos, 1059 - Gopouva, Guarulhos - SP, 07023|(11) 2408-2221
+Guarulhos|Banca Gopoúva|Newsstand|Banca Gopoúva - R. Antônio Nader, 1480 - Gopouva, Guarulhos - SP, 07062-000|(11) 91569-7131
+Guarulhos|Loja Kiespecial|Market|Loja Kiespecial - Av. Guarulhos, 609 - Apto 21 A - Gopouva, Guarulhos - SP, 07023-000|(11) 91328-6603
+Guarulhos|ERC Mini Mercado|Food store|ERC Mini Mercado - R. Gopouva, 571 - Gopouva, Guarulhos - SP, 07062-010|(11) 2229-0585
+Guarulhos|Produtos Naturais e Suplementos em Guarulhos - Empório D' Fi|Health food store|Produtos Naturais e Suplementos em Guarulhos - Empório D' Fibra_GRU - R. Cônego Valadão, 1|(11) 2656-6647
+Guarulhos|OXXO - Emilio II|Market|OXXO - Emilio II - Av. Emílio Ribas, 1553 - Gopouva, Guarulhos - SP, 07051-000|0800 747 6996
+Guarulhos|Açougue Gopouva|Butcher shop|Açougue Gopouva - R. Dr. José Maurício de Oliveira, 359 - Gopouva, Guarulhos - SP, 07092-1|(11) 94787-3580
+Guarulhos|Materiais p/ Construção Gopoúva|Building materials sto|Materiais p/ Construção Gopoúva - R. Cônego Valadão, 432 - Gopouva, Guarulhos - SP, 07040-|(11) 2409-2480
+Guarulhos|Comercial Ponto Com|Supermarket|Comercial Ponto Com - R. Eduardo, 360 - Jardim Flor da Montanha, Guarulhos - SP, 07097-290|(11) 2382-5766
+Guarulhos|Mercado Picanço|Supermarket|Mercado Picanço - R. Santo Cristo, 60 - Picanço, Guarulhos - SP, 07094-150|(11) 2304-1404
+Guarulhos|Supermercado SS - Super Super Picanço|Supermarket|Supermercado SS - Super Super Picanço - R. Condessa Amália, 14 - Jardim Santa Mena, Guarul|(11) 95329-4196
+Guarulhos|Mercado Ponte Forte|Supermarket|Mercado Ponte Forte - Av. João Cavalari, 217 - Vila Herminia, Guarulhos - SP, 07030-020|(11) 2421-0236
+Guarulhos|Supermercado Ponte Grande|Supermarket|São Paulo, Guarulhos, Pte. Grande, R. Cabo João Teruel Fregoni, Supermercado Ponte Grande邮|
+Guarulhos|Supermercado Ponte Grande-Jd.Ponte Alta|Supermarket|Supermercado Ponte Grande-Jd.Ponte Alta - Av. Luiz Gonzaga do Nascimento, 318 - Jardim Pte|(11) 2436-9363
+Guarulhos|Mercado Ponte Grande|Market|Mercado Ponte Grande - R. Catarina Lopes, 609 - Vila Regina, São Paulo - SP, 08225-000|(11) 2286-1659
+Guarulhos|Mercado Tudo de Bom Pra Você|Market|Mercado Tudo de Bom Pra Você - Av. Armando Bei, 1493 - Vila Nova Bonsucesso, Guarulhos - S|(11) 96358-6531
+Guarulhos|Mix Supermercados Loja 01|Supermarket|Mix Supermercados Loja 01 - R. Caetano Picardi, 45 - Morros, Guarulhos - SP, 07135-400|(11) 4963-5557
+Guarulhos|Nagumo Loja Guarulhos Bonsucesso|Supermarket|Nagumo Loja Guarulhos Bonsucesso - Av. Armando Bei, nª 430, Vila Nova Bonsucesso - Guarulh|(11) 2088-9100
+Guarulhos|MERCADINHO VILA NOVA BONSUCESSO|Market|MERCADINHO VILA NOVA BONSUCESSO - Av. Armando Bei, 1341 - Vila Nova Bonsucesso, Guarulhos |(11) 2088-3019
+Guarulhos|Nike Factory Guarulhos|Sporting goods store|Só Marcas Outlet - Via Lateral-Norte, 1175 Shopping, Rod. Pres. Dutra, KM 222 - 3, 0 - Por|(11) 2189-0586
+Guarulhos|Carrefour Hipermercado - Guarulhos|Hypermarket|Carrefour Hipermercado - Guarulhos - Av. Paulo Faccini, 240 - Macedo, Guarulhos - SP, 0711|(11) 3004-2222
+Guarulhos|Supermercado Matsuo|Supermarket|Supermercado Matsuo - Alameda Yayá, 696 - Jardim Aida, Guarulhos - SP, 07060-000|(11) 2459-1914
+Guarulhos|King Star Paulo Faccini|Mattress store|King Star Paulo Faccini - Av. Paulo Faccini, 1829 - Macedo, Guarulhos - SP, 07115-230|(11) 93502-3368
+Guarulhos|OXXO - Itaverava|Market|OXXO - Itaverava - Rua Itaverava, 278 - Vila Camargos, Guarulhos - SP, 07111-040|0800 747 6996
+Guarulhos|Swift meat market|Butcher shop|Swift meat market - Av. Paulo Faccini, 1721 - Jardim Maia, Guarulhos - SP, 07111-000|0800 400 2892
+Guarulhos|Conjunto Residencial Jardim San Remo|Apartment complex|Conjunto Residencial Jardim San Remo - Av. Monteiro Lobato, 828 - Macedo, Guarulhos - SP, |(11) 2440-0079
+Guarulhos|Residencial Lumière|Condominium complex|Residencial Lumière - R. Célso, 84 - Vila Progresso, Guarulhos - SP, 07095-160|(11) 95422-5515
+Guarulhos|Lopes Supermarkets - Villa Augusta|Grocery store|Lopes Supermarkets - Villa Augusta - Av. Guarulhos, 1514 - Vila Augusta, Guarulhos - SP, 0|(11) 2086-9210
+Guarulhos|Furtil Pneus | Centro Automotivo Guarulhos SP (Centro)|Tire shop|Furtil Pneus | Centro Automotivo Guarulhos SP (Centro) - Av. Monteiro Lobato, 1291 - Jardi|(11) 3428-1506
+Guarulhos|Extra Mercado|Supermarket|Extra Mercado - Av. Papa João Paulo I, S/N - Jardim Pres. Dutra, Guarulhos - SP, 07174-005|0800 779 6761
+ZL|Mini mercado|Market|Mini mercado - R. Tijuco Preto, 1565 - Tatuapé, São Paulo - SP, 03316-000|(11) 94013-3957
+ZL|Sonda Supermercado|Supermarket|Sonda Supermercado - R. Apucarana, 1000 - Tatuapé, São Paulo - SP, 03311-000|(11) 2132-0900
+ZL|Mercado Sempre Mais|Supermarket|Mercado Sempre Mais - R. Tuiuti, 1324 - Tatuapé, São Paulo - SP, 03081-000|(11) 3798-2030
+ZL|Ermelino Matarazzo||Ermelino Matarazzo - Cumbica, Guarulhos - São Paulo, 07221-060|
+ZL|Market Small Mooca [Atend. Privado] Minimercados Autônomos p|Convenience store|Market Small Mooca [Atend. Privado] Minimercados Autônomos para Condomínios - R. do Oratór|(11) 98349-7891
+ZL|Nobrega's Market Ltda|Market|Nobrega's Market Ltda - R. Teresina - Mooca, São Paulo - SP, 03185-010|(11) 97130-8321
+ZL|ICHIBAN - Mercado para Condomínios 24h - rede Market4u|Market|ICHIBAN - Mercado para Condomínios 24h - rede Market4u - Av. Conceição - Carandiru, São Pa|(12) 98296-3874
+ZL|Market4U|Convenience store|Market4U - Av. Cupecê, 6062 - Jardim Prudência, São Paulo - SP, 04366-001|
+ZL|Dia Supermercado|Supermarket|Dia Supermercado - R. Júlio de Castilhos, 985 - Belenzinho, São Paulo - SP, 03059-005|0800 723 1470
+ZL|Mini Extra|Supermarket|Mini Extra - R. Tobias Barreto, 1002 - Alto da Mooca, São Paulo - SP, 03176-001|0800 779 6761
+ZL|Mercadinho Serra de Jairé 969|Market|Mercadinho Serra de Jairé 969 - Rua Se6rra de, R. Serra de Jairé, 969 - Alto da Mooca, São|(11) 97202-6413
+ZL|Fuxing Mercadinho|Market|Fuxing Mercadinho - R. da Mooca, 3409 - Mooca, São Paulo - SP, 03165-003|(11) 2606-7225
+ZL|Empório Mooca|Market|Empório Mooca - R. Dr. João Batista de Lacerda, 927 - Quarta Parada, São Paulo - SP, 03177|(11) 95373-6400
+ZL|Mercadinho Bom Mooca|Market|Mercadinho Bom Mooca - R. da Mooca, 1223 - Mooca, São Paulo - SP, 03103-001|(11) 3341-4823
+ZL|Mercadinho Mooca|Market|Mercadinho Mooca - 695, R. Carneiro Leão, 617 - Mooca, São Paulo - SP|
+ZL|Hirota Supermercados|Grocery store|Hirota Supermercados - Rua Taquari, 1058 - Belenzinho, São Paulo - SP, 03166-001|(11) 5585-8080
+ZL|OXXO - Cassandoca Mall|Market|OXXO - Cassandoca Mall - Av. Cassandoca - Mooca, São Paulo - SP, 03169-050|0800 747 6996
+ZL|Famfer Armazém dos Importados|State liquor store|Famfer Armazém dos Importados - R. da Mooca, 3068 - Mooca, São Paulo - SP, 03165-000|(11) 2605-7339
+ZL|Minuto Pão de Açúcar|Supermarket|Minuto Pão de Açúcar - Av. Paes de Barros, 500 - Mooca, São Paulo - SP, 03114-000|0800 779 6761
+ZL|Assaí Atacadista|Wholesaler|Assaí Atacadista - Rua Javari, 403 - Lj 3 - Mooca, São Paulo - SP, 03112-100|(11) 2081-6360
+ZL|Loja Mercado Mix|Fashion accessories st|Loja Mercado Mix - R. dos Campineiros, 190 - Alto da Mooca, São Paulo - SP, 03167-020|(11) 2606-0104
+ZL|Vera Mercadinho|Market|Vera Mercadinho - Rua Siqueira Bueno, 859 - Belenzinho, São Paulo - SP, 03173-010|(11) 97593-4196
+ZL|Casarão do Vinil - Loja de Discos de Vinil|Record store|Casarão do Vinil - Loja de Discos de Vinil - Rua dos Trilhos, 1212 - Alto da Mooca, São Pa|(11) 2645-2808
+ZL|Líquido Mooca|Clothing store|Líquido Mooca - R. da Mooca, 2931 - Alto da Mooca, São Paulo - SP, 03165-001|(11) 98299-6800
+ZL|SB oficial|Convenience store|SB oficial - R. da Mooca, 2848 - Mooca, São Paulo - SP, 03165-000|(11) 99685-8763
+ZL|Cerealista da Mooca|Health food store|Cerealista da Mooca - Av. Cassandoca, 800 - Alto da Mooca, São Paulo - SP, 03169-010|(11) 3368-7226
+ZL|Condomínio Meu Mundo Estação Mooca|Condominium complex|Condomínio Meu Mundo Estação Mooca - Av. Presidente Wilson, 620 - Mooca, São Paulo - SP, 0|(11) 92082-4043
+ZL|Branca|Convenience store|Branca - R. Tobias Barreto, 451 - Mooca, São Paulo - SP, 03176-000|
+ZL|AmPm|Convenience store|AmPm - R. da Mooca, 3622 - Mooca, São Paulo - SP, 03165-000|0800 725 7333
+ZL|Lupo Cassandoca Mooca|Sportswear store|Lupo Cassandoca Mooca - Av. Cassandoca, 98 - Lj 6 - Mooca, São Paulo - SP, 03169-010|(11) 93299-8036
+ZL|Cheirin Bão Mooca|Coffee shop|Cheirin Bão Mooca - R. Tobias Barreto, 917 - Mooca, São Paulo - SP, 03176-000|(11) 91272-0929
+ZL|La Fabrica Empanadas - Mooca|Coffee shop|La Fabrica Empanadas - Mooca - R. Tobias Barreto, 1245 - Mooca, São Paulo - SP, 03112-090|(11) 2533-9735
+ZL|Incontro|Apartment complex|Incontro - R. Tabajaras, 100 - Loja 2 - Mooca, São Paulo - SP, 03121-010|
+ZL|Mamô - Fabbrica Mooca|Women's clothing store|Fabbrica Mooca Mall - Av. Cassandoca, 98 - Ljs 09, 10 e 11 - Mooca, São Paulo - SP, 03169-|(11) 2796-2791
+ZL|Condomínio Edifício Nova Mooca|Condominium complex|Condomínio Edifício Nova Mooca - Rua Marquês de Valença, 369 - 23a - Alto da Mooca, São Pa|(11) 2601-0256
+ZL|Residential Life Action|Condominium complex|Residential Life Action - R. Retiro, 145 - Maranhão, São Paulo - SP, 03073-005|(11) 2227-1716
+ZL|Mini Extra|Supermarket|Mini Extra - R. da Mooca, 3336 - Alto da Mooca, São Paulo - SP, 03165-000|0800 779 6761
+ZL|Condomínio Way Penha|Townhouse complex|Condomínio Way Penha - R. Cirino de Abreu, 263 - Guaiauna, São Paulo - SP, 03630-010|(11) 2370-8656
+ZL|Atacadão - Vila Maria|Warehouse store|Atacadão - Vila Maria - Av. Morvan Dias de Figueiredo, 6167 - Vila Maria, São Paulo - SP, |(11) 2795-4425
+ZL|MINIMART 24HRS|Market|MINIMART 24HRS - Av. das Nações Unidas, 18801 - Jardim Dom Bosco, São Paulo - SP, 04795-10|(11) 4135-5370
+ZL|Multy Home Mooca|Apartment complex|Multy Home Mooca - R. Andrade Reis, 30 - Mooca, São Paulo - SP, 03105-100|
+ZL|Condominio Edificio Villa Borghese|Apartment building|Condominio Edificio Villa Borghese - R. dos Capitães Mores, 93 - Alto da Mooca, São Paulo |
+ZL|Condomínio Villa Reale|Condominium complex|Condomínio Villa Reale - R. Bresser, 1688 - Brás, São Paulo - SP, 03013-040|(11) 2796-7592
+ZL|Smart Store mercado 24 horas|Convenience store|Smart Store mercado 24 horas - Vila Industrial, São Paulo - SP, 03244-150|
+ZL|Market Small, Rede de Minimercados Autônomos para Condomínio|Convenience store|Market Small, Rede de Minimercados Autônomos para Condomínios - R. Dr. Félix, 35 - Aclimaç|(11) 91316-0738
+ZL|Market House - Mini Mercado para Condomínios e Empresas|Market|Market House - Mini Mercado para Condomínios e Empresas - Av. dos Estados, 5350 - Vila Met|(11) 99281-9497
+ZL|Condomínio Nativ Cyrela - Tatuapé|Condominium complex|Condomínio Nativ Cyrela - Tatuapé - R. Serra de Botucatu, 2153 - Chácara Califórnia, São P|
+ZL|Residential Condominium Bandeirantes|Condominium complex|Residential Condominium Bandeirantes - Av. Dr. Orêncio Vidigal, 598 - Penha de França, São|
+ZL|Assaí Penha Marginal Tietê|Wholesaler|Assaí Penha Marginal Tietê - Av. Condessa Elizabeth de Robiano, 5500 - Jardim America da P|(11) 2641-2266
+ZL|MercaCond Minimercados de Condomínios|Market|MercaCond Minimercados de Condomínios - Rua Oberwil, 90 Av Dr. Guilherme Dumont Vilares, 6|(11) 98858-6563
+ZL|Your Market - Mercados em Condomínios e Empresas|Market|Your Market - Mercados em Condomínios e Empresas - R. Leandro Soares, 64 - Vila Formosa, S|(11) 94764-0137
+ZL|Empório do seu Flor|Gourmet grocery store|Empório do seu Flor - Av. Gabriela Mistral, 160 - Box 11 e 12 - Penha de França, São Paulo|(11) 99263-3071
+ZL|Mercado Municipal da Penha|Market|Mercado Municipal da Penha - Av. Gabriela Mistral, 160 - Penha de França, São Paulo - SP, |
+ZL|Hortifruti Penha|Market|Hortifruti Penha - Av. Penha de França, 751 - Penha de França, São Paulo - SP, 03606-010|
+ZL|Esquina das Frutas|Fruit and vegetable st|Esquina das Frutas - Av. Gabriela Mistral, 160 - Penha de França, São Paulo - SP, 03701-00|(11) 96133-6979
+ZL|Vivaz Penha|Apartment complex|Vivaz Penha - Av. Condessa Elizabeth de Robiano, 6000 - Jardim America da Penha, São Paulo|(11) 95817-3784
+ZL|Condomínio Ilha do Verde Penha|Condominium complex|Condomínio Ilha do Verde Penha - Rua Manuel Leiroz, 400 - Vila Penteado, São Paulo - SP, 0|(11) 3500-3223
+ZL|Lumina Park Club|Condominium complex|Lumina Park Club - R. Prof. Rodolfo São Tiago, 157 - C 22 - Belenzinho, São Paulo - SP, 03|(11) 2292-3651
+ZL|Empório Penha|Health food store|Empório Penha - Av. Penha de França, 677 - Penha de França, São Paulo - SP, 03606-010|(11) 94600-8154
+ZL|Frambor Empório|Gourmet grocery store|Frambor Empório - Av. Gabriela Mistral, 160 - Penha de França, São Paulo - SP, 03701-000|(11) 93049-7490
+ZL|Posto Petrobras|Gas station|Posto Petrobras - Av. Condessa Elizabeth de Robiano, 3280 - Penha de França, São Paulo - S|(11) 2295-3539
+ZL|Spani Atacadista Tatuapé|Supermarket|Spani Atacadista Tatuapé - Praça Dr. Almeida Junqueira, 44 - Maranhão, São Paulo - SP, 030|0800 702 5004
+ZL|Mercado Amak|Market|Mercado Amak - Largo São José do Maranhão, 13 - Tatuapé, São Paulo - SP, 03089-000|
+ZL|Pomar da Vila - Tatuapé|Produce market|Pomar da Vila - Tatuapé - Av. Celso Garcia, 4856 - Tatuapé, São Paulo - SP, 03064-000|(11) 3798-4713
+ZL|Supermercados Preço & Cia.|Supermarket|Supermercados Preço & Cia. - R. Tuiuti, 904 - Tatuapé, São Paulo - SP, 03081-000|(11) 2501-4800
+ZL|FM2 negocios|General store|FM2 negocios - R. Itapeti, 760 - Tatuapé, São Paulo - SP, 03324-002|(11) 97465-8078
+ZL|Supermercado MB|Supermarket|Supermercado MB - R. Intendência, 21 - Belém, São Paulo - SP, 03015-010|(11) 97973-0040
+ZL|Condomínio Residencial Aldeia dos Pássaros|Condominium complex|Condomínio Residencial Aldeia dos Pássaros - Est. Velha da Penha, 88 - Tatuapé, São Paulo |(11) 4009-1000
+ZL|Supermarkets Mambo - Tatuapé|Supermarket|Supermarkets Mambo - Tatuapé - R. Serra de Botucatu, 1703 - Tatuapé, São Paulo - SP, 03317|(11) 2227-5900
+ZL|OXXO - Triunfo Tatuapé|Market|OXXO - Triunfo Tatuapé - Av. Celso Garcia, 5682 - Tatuapé, São Paulo - SP, 03064-000|0800 747 6996
+ZL|Hortifruti & Supermercado|Supermarket|Hortifruti & Supermercado - R. Cel. Gustavo Santiago, 71 - Vila Zilda, São Paulo - SP, 030|
+ZL|Real da Praça Mercado|Market|Real da Praça Mercado - Largo São José do Maranhão, 95 - Maranhão, São Paulo - SP, 03089-0|(11) 2295-0488
+ZL|Papiro Comercio de Embalagens|Moving supply store|Papiro Comercio de Embalagens - R. Frei Bertoldo, 151 - Tatuapé, São Paulo - SP, 03090-040|(11) 2296-0938
+ZL|Dia Supermercado|Supermarket|Dia Supermercado - Av. Celso Garcia, 4105 - Tatuapé, São Paulo - SP, 03064-000|0800 723 1470
+ZL|Carrefour Express Penha de França|Supermarket|Carrefour Express Penha de França - Av. Penha de França, 323 - Penha de França, São Paulo |(11) 3004-2222
+ZL|Mini Extra|Supermarket|Mini Extra - R. Cuiabá, 165/195 - Alto da Mooca, São Paulo - SP, 03183-000|0800 779 6761
+ZL|Market Small Tatuapé [ Atend.Privado] Minimercados Autônomos|Convenience store|Market Small Tatuapé [ Atend.Privado] Minimercados Autônomos para Condomínios - R. Duarte |(11) 93768-9884
+ZL|Market Small Vila Prudente [Atend. Privado] Minimercados Aut|Convenience store|Market Small Vila Prudente [Atend. Privado] Minimercados Autônomos para Condomínios - Av. |(11) 98349-7891
+ZL|E-expresso foods - Minimercado em condomínios|Market|E-expresso foods - Minimercado em condomínios - Rua Siqueira Bueno, 1256 - Tatuapé, São Pa|(11) 2091-5091
+ZL|Market Small Santana [Atend. Privado] Minimercados Autônomos|Convenience store|Market Small Santana [Atend. Privado] Minimercados Autônomos para Condomínios - R. Alfredo|(11) 91033-4580
+ZL|Mini Mercado Bom Dia|Market|Mini Mercado Bom Dia - R. Palmitinho, 26 - Itaquera, São Paulo - SP, 08210-020|(11) 2071-6707
+ZL|Mini Mercado Hora Certa|Supermarket|Mini Mercado Hora Certa - R. Dona Ana Araújo de Paula, 185 - Vila Santa Clara, São Paulo -|(11) 2154-7172
+ZL|Market 4 You|Warehouse|Market 4 You - R. Dr. Georgino Paulino dos Santos - Freguesia do Ó, São Paulo - SP, 02967-|(11) 98216-5188
+ZL|Market4u Centro de Distribuição Franqueadora||Market4u Centro de Distribuição Franqueadora - Rua Padre Domingos Tonini, 145 - Remédios, |
+ZL|Market4u mini mercado|Grocery store|Market4u mini mercado - Av. Guilherme George, 1691 - Vila Carrão, São Paulo - SP, 08750-53|
+ZL|Mercadinho Altas Horas|Market|Mercadinho Altas Horas - R. Aléia, 1026 - Cidade Antônio Estêvão de Carvalho, São Paulo - |(11) 94633-7857
+ZL|Serv Sempre - Itaquera|Market|Serv Sempre - Itaquera - R. Bruno Zabala, 50 - Itaquera, São Paulo - SP, 08250-590|(11) 2339-3995
+ZL|Mini Extra|Supermarket|Mini Extra - Rua Américo Salvador Novelli, 364 - Itaquera, São Paulo - SP, 08210-090|0800 779 6761
+ZL|Mercadinho 2000|Supermarket|Mercadinho 2000 - R. Colonial das Missões, 160 - Itaquera, São Paulo - SP, 08210-120|(11) 2286-4753
+ZL|Mercado Dia a Dia|Market|Mercado Dia a Dia - R. Sabbado D'Ângelo, 198057 - Itaquera, São Paulo - SP, 08210-790|
+ZL|Mercadinho Da Carmela E Vinho Do Sul|Supermarket|Mercadinho Da Carmela E Vinho Do Sul - R. São Francisco do Piauí, 148 - Itaquera, São Paul|
+ZL|Fort Lux Eletricidade Industrial|Lighting store|Fort Lux Eletricidade Industrial - R. Azevedo Soares, 2147 - Vila Gomes Cardim, São Paulo |(11) 2294-2100
+ZL|Nobres Tech: Manutenção de Notebook, Montagem de Computador,|Computer store|Nobres Tech: Manutenção de Notebook, Montagem de Computador, PC Gamer, São Paulo - R. Antô|(11) 2924-8873
+ZL|GRD STORE|Electronics store|GRD STORE - Rua Catiguá, 159 - Tatuapé, São Paulo - SP, 03065-030|(11) 91345-1377
+ZL|Phone Brasil|Cell phone store|Phone Brasil - R. Serra de Bragança, 352 - Vila Gomes Cardim, São Paulo - SP, 03318-000|(11) 4327-5906
+ZL|Vaapty Tatuapé|Auto market|Vaapty Tatuapé - R. Antônio de Barros, 2118 - Tatuapé, São Paulo - SP, 03401-001|(11) 99869-2909
+ZL|Lopes Supermercados|Grocery store|Lopes Supermercados - R. Sabbado D'Ângelo, 1980 - Itaquera, São Paulo - SP, 08210-791|(11) 2524-5067
+ZL|Deny Sports|Sporting goods store|Deny Sports - R. Gonçalves Crespo, 78 - Store 113 / 114 - Tatuapé, São Paulo - SP, 03066-0|(11) 2092-9114
+ZL|Portobello Shop Anália Franco|Flooring store|Portobello Shop Anália Franco - R. Eleonora Cintra, 263 - Jardim Analia Franco, São Paulo |(11) 2673-1975
+ZL|Lendario Card Games|Game store|Lendario Card Games - Av. Celso Garcia, 4367 - Tatuapé, São Paulo - SP, 03063-000|
+ZL|Big Outlet Itaquera|Clothing store|Big Outlet Itaquera - Rua Tomazzo Ferrara, 112 - Itaquera, São Paulo - SP, 08210-220|(11) 99158-3336
+ZL|Loja do Desejo - Sex Shop e Moda intima com os melhores preç|Women's clothing store|Loja do Desejo - Sex Shop e Moda intima com os melhores preços! - R. Antônio Macedo, 404 -|(11) 99765-0468
+ZL|Doces Vinni|Market|Doces Vinni - R. Dr. Aureliano Barreiros, 233 - Itaquera, São Paulo - SP, 08210-450|(11) 97684-5033
+ZL|AmPm|Convenience store|AmPm - R. Serra de Bragança, 1675 - Tatuapé, São Paulo - SP, 03318-000|(11) 98208-9080
+ZL|Cibideias|Scrapbooking store|Cibideias - R. Serra de Japi, 840 - Tatuapé, São Paulo - SP, 03309-000|(11) 2872-7986
+ZL|Mercadinho e adega 24 horas|Traditional market|Mercadinho e adega 24 horas - R. Manuel Vanique, 49 - Jardim Ipanema (Cidade Lider), São P|(11) 98155-5805
+ZL|Connect São Mateus 1 e 2|Apartment complex|Connect São Mateus 1 e 2 - R. André de Almeida, 2665 - Cidade São Mateus, São Paulo - SP, |(11) 3046-9696
+ZL|Mercadinho Todo Dia Carrão|Supermarket|Mercadinho Todo Dia Carrão - R. Luzia da Conceição Moraes, 483 - Vila Carrão, São Paulo - |(11) 97734-7806
+ZL|Atacadão - Aricanduva|Warehouse store|Atacadão - Aricanduva - Av. Aricanduva, 3600 - Vila California, São Paulo - SP, 03490-000|(11) 2392-3725
+ZL|Condomínio Edifício Jardim Novo Mundo|Condominium complex|Condomínio Edifício Jardim Novo Mundo - R. Terceiro-Sargento João Soares de Faria, 470 - P|(11) 2636-2565
+ZL|Condomínio Reserva do Alto|Condominium complex|Condomínio Reserva do Alto - R. Simone Martini, 285 - Jardim Ipanema (Zona Leste), São Pau|(11) 3455-6670
+ZL|Residencial Cádiz|Condominium complex|Residencial Cádiz - R. Antônio de Barros, 2501 - Vila Carrão, São Paulo - SP, 03401-001|(11) 2225-0182
+ZL|Ares da Praça - Anália Franco|Condominium complex|Ares da Praça - Anália Franco - Rua Pretória, 437 - Jardim Analia Franco, São Paulo - SP, |(11) 97788-7353
+ZL|Apê da Minha Vida|Condominium complex|Apê da Minha Vida - Rua Ribeirópolis, 532 - Jardim Independência (São Paulo), São Paulo - |
+ZL|Extra Mercado|Supermarket|Extra Mercado - Av. Nagib Farah Maluf, 249 - Conj. Res. José Bonifácio, São Paulo - SP, 08|0800 779 6761
+ZL|POP SP|Townhouse complex|POP SP - Rua Correia da Câmara, 452 - Vila Tolstoi, São Paulo - SP, 03268-160|
+ZL|Mini Extra|Supermarket|Mini Extra - R. Santo Amaro, 283 - Bela Vista, São Paulo - SP, 01315-001|0800 779 6761
+ZL|Moov Estação Brás|Apartment complex|Moov Estação Brás - R. Cel. Mursa, 56 - Brás, São Paulo - SP, 03043-050|
+ZL|Condomínio Edifício Parque Europa|Condominium complex|Condomínio Edifício Parque Europa - Rua Dr. Cristiano Altenfelder Silva, 276 - Vila Carrão|(11) 2781-6836
+ZL|Wise|Holiday apartment rent|Wise - R. Voluntários da Pátria, 774 - Santana, São Paulo - SP, 02010-000|(11) 3198-7555
+ZL|Mercado Okinawa|Market|Mercado Okinawa - R. Afonso Pena, 560 - Bom Retiro, São Paulo - SP, 01124-000|(11) 94485-6164
+ZL|TOP MARKET FOR YOU|Market|TOP MARKET FOR YOU - Av. Água Fria, 40 - Água Fria, São Paulo - SP, 02333-001|(11) 91407-2200
+ZL|Spazio Vitta Vila Ema|Apartment complex|Spazio Vitta Vila Ema - Av. Vila Ema, 1899 - Vila Ema, São Paulo - SP, 03281-000|(11) 2211-8698
+ZL|Carrefour Hipermercado Aricanduva|Hypermarket|Carrefour Hipermercado Aricanduva - Av. Rio das Pedras, 555 - Jardim Aricanduva, São Paulo|(11) 3004-2222
+ZL|Condomínio Mountain Park|Condominium complex|Condomínio Mountain Park - Av. Vila Ema, 3881 - Vila Ema, São Paulo - SP, 03281-001|(11) 2115-3261
+ZL|Residencial High Club|Condominium complex|Residencial High Club - Av. Conceição, 2150 - Vila Guilherme, São Paulo - SP, 02072-002|(11) 2901-0100
+ZL|Mercadinho Bella Mixtura|Convenience store|Mercadinho Bella Mixtura - R. Francisco Rossano, 109 - Vila California, São Paulo - SP, 03|(11) 98270-3924
+ZL|Condomínio Ventos do Leste|Condominium complex|Condomínio Ventos do Leste - Av. Ajarani, 490 - Cidade Patriarca, São Paulo - SP, 03548-00|(11) 2684-0821
+ZL|Extra Mercado|Supermarket|Extra Mercado - Rua: Glicerio, 90 - Liberdade, São Paulo - SP, 01514-000|0800 779 6761
+ZL|Mercadinho Formosa|Market|Mercadinho Formosa - Av. Dr. Eduardo Cotching, 825 - Vila Formosa, São Paulo - SP, 03356-0|(11) 2675-0932
+ZL|Mercadão Municipal da Vila Formosa|Market|Travessa da - Praça Canárias, S/Número, Av. Dr. Eduardo Cotching, 1810 - Vila Formosa, São|
+ZL|Minimercado J.r.v. Formosa Ltda.|Supermarket|Minimercado J.r.v. Formosa Ltda. - R. Mandioré, 598 - Vila Formosa, São Paulo - SP, 03360-|(11) 3384-4810
+ZL|Villa Market|Market|Villa Market - R. Angá, 777 - Vila Formosa, São Paulo - SP, 03360-000|(11) 91163-6085
+ZL|Supermercado Supremo|Supermarket|Supermercado Supremo - Av. Monsenhor Antônio Castro, 638 - Jardim Vila Formosa, São Paulo |(11) 2154-2151
+ZL|Extra Mercado|Supermarket|Extra Mercado - Rua Oswaldo Arouca, 14 - Vila Formosa, São Paulo - SP, 03363-000|0800 779 6761
+ZL|Empório Holanda|Gourmet grocery store|Mercado Municipal - Box 11 e 12 - Vila Formosa, São Paulo - SP, 03359-120|(11) 93901-1016
+ZL|Avícola Miyashiro|Poultry store|Avícola Miyashiro - Praça Canárias, s/n - Box 1,2 e 3 - Vila Formosa, São Paulo - SP, 0335|(11) 2674-3079
+ZL|Carnes Elite|Cold cut store|Carnes Elite - Praça Canárias, Box 05 e 06 - Vila Formosa, São Paulo - SP, 03359-120|(11) 2674-3752
+ZL|Laticínios Holanda|Dairy supplier|Mercado Municipal da - Praça Canárias, Box 9 e 10 - Vila Formosa, São Paulo - SP, 03359-12|(11) 2674-5891
+ZL|Emporio Canárias|Market|Emporio Canárias - Praça Canárias, Box 14 - Vila Formosa, São Paulo - SP, 03358-120|(11) 2674-4399
+ZL|Mercadão Pet Vila Formosa|Pet store|Mercadão Pet Vila Formosa - Rua Aracê, 204 - Vila Formosa, São Paulo - SP, 03362-050|(11) 3586-4444
+ZL|OXXO - Vitta|Market|OXXO - Vitta - R. Dr. Ângelo Vita, 404 - Vila Zilda, São Paulo - SP, 03311-002|0800 747 6996
+ZL|Mini Extra|Supermarket|Mini Extra - R. Vilela, 710 - Tatuapé, São Paulo - SP, 03314-000|0800 779 6761
+ZL|Carrefour Express Tuiuti|Supermarket|Carrefour Express Tuiuti - R. Tuiuti, 2413 - Tatuapé, São Paulo - SP, 03307-005|(11) 3004-2222
+ZL|Carrefour Express Itapura|Supermarket|Carrefour Express Itapura - R. Itapura, 711 - Vila Gomes Cardim, São Paulo - SP, 03310-000|(11) 3004-2222
+ZL|Mini Extra|Supermarket|Mini Extra - Av. Campanella, 805 - Itaquera, São Paulo - SP, 08220-831|0800 779 6761
+ZL|St. Marche|Supermarket|St. Marche - R. Padre Estevão Pernet, 767 - Tatuapé, São Paulo - SP, 03315-000|(11) 4933-6648
+ZL|Adega Tatuapé 24 Horas|Wine store|Adega Tatuapé 24 Horas - Rua Dante Pellacani, 92 - Jardim Analia Franco, São Paulo - SP, 0|(11) 99294-6628
+ZL|Atacadão - Tatuapé|Wholesaler|Atacadão - Tatuapé - Av. Salim Farah Maluf, Antigo Carrefour - Tatuapé, São Paulo - SP, 03|0800 722 8472
+ZL|Mercado Poema|Supermarket|Mercado Poema - R. Filipe Camarão, 148 - Tatuapé, São Paulo - SP, 03065-000|(11) 2092-5083
+ZL|Dia Supermercado|Supermarket|Dia Supermercado - R. Cantagalo, 1508 - Vila Gomes Cardim, São Paulo - SP, 03319-001|0800 723 1470
+ZL|Extra Mercado|Supermarket|Extra Mercado - Largo São José do Belém, 23 - Belenzinho, São Paulo - SP, 03057-040|0800 779 6761
+ZL|Assaí Atacadista - Tatuapé - Marginal Tietê|Wholesaler|Assaí Atacadista - Tatuapé - Marginal Tietê - R. Ulisses Cruz, 993 - Tatuapé, São Paulo - |(11) 2095-8100
+ZL|Benta Empório|Gourmet grocery store|Benta Empório - R. Santa Maria, 441 - Tatuapé, São Paulo - SP, 03085-000|(11) 2295-6319
+ZL|Assaí Atacadista|Supermarket|Assaí Atacadista - Av. Morvan Dias de Figueiredo, 3231 - Vila Maria, São Paulo - SP, 02063|(11) 2632-0520
+ZL|OXXO - Botu Carioca|Market|OXXO - Botu Carioca - R. Serra de Botucatu, 749 - Vila Gomes Cardim, São Paulo - SP, 03317|0800 747 6996
+ZL|Extra Mercado|Supermarket|Extra Mercado - Av. Amador Bueno da Veiga, 1355 - Penha de França, São Paulo - SP, 03635-0|0800 779 6761
+ZL|Mercadinho Hano|Market|Mercadinho Hano - R. Ten-Cel. Soares Neiva, 254 - Vila Aricanduva, São Paulo - SP, 03503-0|(11) 2097-0485
+ZL|JD FOOD MERCADOS AUTÔNOMOS|Market|JD FOOD MERCADOS AUTÔNOMOS - Av. Celso Garcia, 5640 - Tatuapé, São Paulo - SP, 03064-000|(11) 98154-9501
+ZL|Minimercado Autônomo|Market|Minimercado Autônomo - Praça Cel. Brasilio Fonseca - Centro, Guararema - SP, 08900-000|
+ZL|Pescados Atlântico|Fish store|Pescados Atlântico - Praça Canárias, Box 24 - Vila Formosa, São Paulo - SP, 03359-120|(11) 2674-3467
+ZL|Supermercado Tiradentes- Cidade Tiradentes|Supermarket|Supermercado Tiradentes- Cidade Tiradentes - Av. dos Metalúrgicos, 1111 - Lj 6 - Cidade Ti|(11) 2964-8099
+ZL|Mercado Municipal Cidade Tiradentes|Produce market|antigo Sacolão - Av. dos Metalúrgicos, 2229 - Cidade Tiradentes, São Paulo - SP, 08471-000|(11) 3227-3474
+ZL|Armazém Solidário Cidade Tiradentes|Market|Armazém Solidário Cidade Tiradentes - Av. dos Metalúrgicos, 2161 - Cidade Tiradentes, São |
+ZL|Supermercado Nova Tiradentes|Supermarket|Supermercado Nova Tiradentes - R. Moisés de Corena, 1403 - Cidade Tiradentes, São Paulo - |(11) 2964-3580
+ZL|Mercado Central Cidade Tiradentes|Supermarket|Mercado Central Cidade Tiradentes - R. Mar de Baffim, 105 - Cidade Tiradentes, São Paulo -|
+ZL|Mercado Dente de Leite|Supermarket|Mercado Dente de Leite - R. Padre Aldemar Moreira, 103 - Sl 2 - Cidade Tiradentes, São Pau|(11) 2559-0600
+ZL|Mercadinho 6 Irmãos|Market|Mercadinho 6 Irmãos - R. Antônio Cinati, 18 - Cidade Tiradentes, São Paulo - SP, 08471-300|(11) 2282-1777
+ZL|Kami Mercado|Supermarket|Kami Mercado - R. Curupá, 166 - Vila Formosa, São Paulo - SP, 03355-010|(11) 2359-6809
+ZL|Lourenço Market|Market|Mercado municipal de - Praça Canárias, Box 11/12 - Vila Formosa, São Paulo - SP, 03359-120|(11) 96163-9470
+ZL|Hirota Food Supermercados (Vila Formosa)|Grocery store|Hirota Food Supermercados (Vila Formosa) - Av. Dr. Eduardo Cotching, 1644 - Vila Formosa, |
+ZL|Liquidae Vila Formosa|Electronics store|Liquidae Vila Formosa - Av. Dr. Eduardo Cotching, 1986 - Vila Formosa, São Paulo - SP, 033|(11) 99173-3264
+ZL|MECS ALIMENTOS - EMPORIO BISCOCK VL FORMOSA|Supermarket|MECS ALIMENTOS - EMPORIO BISCOCK VL FORMOSA - Praça Canárias, SN - Box 25 - Vila Formosa, |(11) 2268-1675
+ZL|Casa Suiça e Marilan Loja de Fábrica São Paulo Tatuapé|Store|Casa Suiça e Marilan Loja de Fábrica São Paulo Tatuapé - R. Azevedo Soares, 809 - Vila Gom|(11) 2295-1314
+ZL|Bazaar Brothers Kido|Stationery store|Bazaar Brothers Kido - Av. Dr. Eduardo Cotching, 1922 - Vila Formosa, São Paulo - SP, 0335|(11) 2673-4355
+ZL|Shell Select|Convenience store|Shell Select - R. Emília Marengo, 895 - Vila Reg. Feijó, São Paulo - SP, 03336-000|0800 728 1616
+ZL|Mais Festa|Party store|Mais Festa - Rua Acuruí, 119 - Vila Formosa, São Paulo - SP, 03355-000|(11) 2268-0220
+ZL|Market4u Condominio Habitat Club|Market|Market4u Condominio Habitat Club - R. Antônio Aggio, 1005 - Jardim Ampliacao, São Paulo - |
+ZL|Market4u|Market|Market4u - Estr. do Aladino - Finco, São Bernardo do Campo - SP, 09831-525|(11) 93259-0454
+ZL|Market4u Houx|Convenience store|Market4u Houx - R. Fernão Dias, 551 - Pinheiros, São Paulo - SP, 05427-011|
+ZL|Mini Extra|Supermarket|Mini Extra - Av. Lins de Vasconcelos, 1770 - Jardim da Gloria, São Paulo - SP, 01538-001|0800 779 6761
+ZL|Mini shopping Vila Formosa|Shopping mall|Mini shopping Vila Formosa - Av. Dr. Eduardo Cotching, 2078 - Vila Formosa, São Paulo - SP|
+ZL|Guincho 24 Horas|Towing service|Guincho 24 Horas - Av. Airton Pretini, 549 - Jardim America da Penha, São Paulo - SP, 0309|(11) 91847-6146
+ZL|Facility Home Market - Mercadinhos 24h para Condomínios Resi|Market|Torre A - R. Dr. Orlando Feirabend Filho, 230 - Sala 1611 - Parque Res. Aquarius, São José|(12) 99125-4065
+ZL|Villaggio Nova Carrao|Apartment complex|Villaggio Nova Carrao - R. Refinaria Mataripe, 365 - Vila Antonieta, São Paulo - SP, 03477|(11) 3198-7555
+ZL|Extra Hiper|Supermarket|Extra Hiper - Av. Dr. Ricardo Jafet, 1501 - Vila Santa Eulália, São Paulo - SP, 04260-020|0800 779 6761
+ZL|Assaí Atacadista|Wholesaler|Assaí Atacadista - Av. Sapopemba, 9250 - Jardim Planalto, São Paulo - SP, 03988-000|(11) 2197-1500
+ZL|Mercado Nova Geração - Cidade Tiradentes|Market|Mercado Nova Geração - Cidade Tiradentes - R. Padre Aldemar Moreira, 105 - Cidade Tiradent|(11) 95470-3448
+ZL|São Carlos Mercado|Market|São Carlos Mercado - R. Herval, 1071 - Belenzinho, São Paulo - SP, 03062-000|(11) 2291-9238
+ZL|Mini Mercado Bom Gosto|Market|Mini Mercado Bom Gosto - R. José Francisco Brandão - Cidade Tiradentes, São Paulo - SP, 08|(11) 98794-9179
+ZL|Disc Importados|Electronics store|Disc Importados - R. Itapura, 239 - Loja 1 - Mezanino - Tatuapé, São Paulo - SP, 03310-000|(11) 99146-2961
+ZL|Extra Mercado|Supermarket|Extra Mercado - Av. Souza Ramos, 24 - Complemento 74 - Cidade Tiradentes, São Paulo - SP, |0800 779 6761
+ZL|Merciaria do Chico|Produce market|Merciaria do Chico - Rua Achille Stefani, 73 - Cidade Tiradentes, São Paulo - SP, 08471-19|
+ZL|Roldão|Grocery store|Roldão - Av. Alcântara Machado, 2078 - Mooca, São Paulo - SP, 03102-004|(11) 2797-0010
+ZL|MercadoCar Aricanduva|Auto parts market|MercadoCar Aricanduva - Av. Aricanduva, 6049 - Aricanduva, São Paulo - SP, 03527-000|(11) 2206-5000
+ZL|Blem Home Resort|Condominium complex|Blem Home Resort - R. Toledo Barbosa, 326 - Belenzinho, São Paulo - SP, 03061-000|
+ZL|Mercadominio|Supermarket|Mercadominio - R. Aristódemo Gazzotti, 602 - Vila das Belezas, São Paulo - SP, 05840-020|(11) 3294-1408
+ZL|Lavanderia 24h Tiradentes - 1, 2, 3 Lavou!|Laundromat|Lavanderia 24h Tiradentes - 1, 2, 3 Lavou! - Av. dos Metalúrgicos, 1315 - Cidade Tiradente|(11) 91008-5510
+ZL|Minimercado Ben-Hur|Market|Minimercado Ben-Hur - R. João Adolfo, 75 - Centro Histórico de São Paulo, São Paulo - SP, |
+ZL|Mercadex 24h|Grocery store|Mercadex 24h - Av. das Nações Unidas, 17007 - Várzea de Baixo, São Paulo - SP, 04730-090|(11) 91280-5658
+ZL|Mercadinho 24 Horas|Supermarket|2438 Cond Edifício Nova Ipiranga - R. Amaral Gurgel, 425 - Vila Buarque, São Paulo - SP, 0|
+ZL|X Supermercados|Grocery store|X Supermercados - Av. Aricanduva, 5555 - Aricanduva, São Paulo - SP, 03930-110|(11) 97493-2695
+ZL|Mercado Mix - Itaim Paulista|Market|Mercado Mix - Itaim Paulista - Estrada Dom João Nery, 405 - Vila Silva Teles, São Paulo - |
+ZL|BENI'S 25 – Mercado Autônomo para Condomínios e Empresas|Market|BENI'S 25 – Mercado Autônomo para Condomínios e Empresas - R. Oscar Freire, 1375 - Pinheir|(11) 99407-1828
+ZL|JR Mercadinho|Market|JR Mercadinho - R. Nazaré, 48 - Vila Nova Uniao, São Paulo - SP, 08071-069|(11) 2031-1884
+ZL|Mercado Inteligente|Grocery store|Mercado Inteligente - R. Pedroso, 351 - Bela Vista, São Paulo - SP, 01322-010|(82) 98757-0679
+ZL|Mercadinho SP|General store|Mercadinho SP - Rua Sebastião Meirelles Suzano, Bairro das Pedras, Cotia -SP cep, Cotia - |(11) 96332-7133
+ZL|Cacau Show - Chocolates|Chocolate shop|Cacau Show - Chocolates - Rua Domingos Agostim, 91 - Loja 274 - Piso Superior - Tatuapé, S|(11) 99456-3158
+ZL|MarketYes|Grocery store|MarketYes - Av. Paulista, 171 - 4º andar - Bela Vista, São Paulo - SP, 01311-904|(11) 98084-5858
+ZL|Autônomo||Autônomo - R. Antônio João de Medeiros, 354 - Jardim Tua, São Paulo - SP, 08140-060|(11) 2561-7856
+ZL|Loja Brigatta Tatuapé, produtos para Confeitaria e Sorveteri|Manufacturer|Loja Brigatta Tatuapé, produtos para Confeitaria e Sorveteria - Bebida Láctea Brigatta - R|
+ZL|Minuto Pão de Açúcar|Supermarket|Minuto Pão de Açúcar - R. Ulisses Cruz, 891/915 - Tatuapé, São Paulo - SP, 03077-000|0800 779 6761
+ZL|Mercado Top|Supermarket|São Paulo, Belem, R. Marquês de Abrantes, Mercado Top邮政编码: 03060-020|(11) 2081-0773
+ZL|Cobasi Carrão - São Paulo|Pet supply store|Cobasi Carrão - São Paulo - R. Serra de Botucatu, 1759 - Lj 02 - Vila Gomes Cardim, São Pa|(11) 4040-2275
+ZL|Chocolândia Tatuapé|Supermarket|Chocolândia Tatuapé - R. Padre Estevão Pernet, 87 - Tatuapé, São Paulo - SP, 03315-000|(11) 2942-8434
+ZL|Vonný Cosméticos - Tatuapé|Cosmetics store|Vonný Cosméticos - Tatuapé - R. Tuiuti, 2002 - Tatuapé, São Paulo - SP, 03307-005|(11) 91189-1830
+ZL|Calhas Carrão|Home improvement store|Calhas Carrão - Largo São José do Maranhão, 83 - Tatuapé, São Paulo - SP, 03089-010|(11) 2096-0245
+ZL|Loja Rythmoon|Sporting goods store|Piso Inferior - R. Dona Januária, 39 - Jardim Analia Franco, São Paulo - SP, 03336-055|(11) 98121-4770
+ZL|Cobasi Tatuapé - São Paulo|Pet supply store|Cobasi Tatuapé - São Paulo - R. Visc. de Itaboraí, 85 - Vila Azevedo, São Paulo - SP, 0330|(11) 2227-2010
+ZL|Bahia images - Factory Store|Religious goods store|Bahia images - Factory Store - Av. Álvaro Ramos, 1861 - Água Rasa, São Paulo - SP, 03331-0|(11) 96497-1964
+ZL|Mobyou Tatuapé|Motorcycle shop|Mobyou Tatuapé - R. Antônio de Barros, 1989 - Tatuapé, São Paulo - SP, 03401-000|(11) 96900-8509
+ZL|Supermarkets Nagumo Tibúrcio 2|Supermarket|Supermarkets Nagumo Tibúrcio 2 - Rua Tibúrcio de Sousa, 900 - Itaim Paulista, São Paulo - |(11) 2563-2700
+ZL|Lopes Supermercados|Grocery store|Lopes Supermercados - Avenida Marechal Tito, 5599 - Itaim Paulista, São Paulo - SP, 08115-|(11) 2025-1010
+ZL|Magazine Luiza|Department store|Magazine Luiza - Avenida Marechal Tito, 4459 - Itaim Paulista, São Paulo - SP, 08115-100|(11) 92008-0709
+ZL|Higa's Supermercados|Supermarket|Higa's Supermercados - Praça Silva Teles, 57A - Itaim Paulista, São Paulo - SP, 08140-010|(11) 4810-8683
+ZL|Lojão das Pratas no Tatuapé na Rua Tuiuti, 1505. Loja especi|Wholesale jeweler|Lojão das Pratas no Tatuapé na Rua Tuiuti, 1505. Loja especializada em pratas no Tatuapé. |(11) 98342-8340
+ZL|Official Store TSG|Clothing store|Official Store TSG - R. Itapeti, 480 - Tatuapé, São Paulo - SP, 03324-002|(11) 96418-5075
+ZL|Espaço da musica Loja e Luthieria|Musical instrument sto|Espaço da musica Loja e Luthieria - Av. Celso Garcia, n° 5300 - Tatuapé, São Paulo - SP, 0|(11) 97642-2824
+ZL|Maju Maquiagens|Cosmetics store|Maju Maquiagens - R. Francisco Marengo, 837 - Tatuapé, São Paulo - SP, 03313-000|(11) 92177-9945
+ZL|Mercadão Pet Marechal|Pet store|Mercadão Pet Marechal - Avenida Marechal Tito, 6510 - Itaim Paulista, São Paulo - SP, 0811|(11) 2025-1784
+ZL|Condomínio Projeto Viver|Condominium complex|Condomínio Projeto Viver - Av. Celso Garcia, 1907 - Belem, São Paulo - SP, 03015-000|(11) 3798-5060
+ZL|Mundo mais Natural - Loja 3|Health food store|Mundo mais Natural - Loja 3 - R. Tuiuti, 1877 - Tatuapé, São Paulo - SP, 03307-005|(11) 2094-5931
+ZL|TIM|Telecommunications ser|TIM - R. Gonçalves Crespo, 78 - 1.º Piso - 211 - Tatuapé, São Paulo - SP, 03066-030|(11) 98118-0100
+ZL|Mercado Da Villa|Grocery store|Mercado Da Villa - Av. Melchert, 905 - Vila Matilde, São Paulo - SP, 03508-000|(11) 94711-0136
+ZL|DF Casa Imóveis - Unidade Vila Matilde|Real estate agency|DF Casa Imóveis - Unidade Vila Matilde - Av. Waldemar Carlos Pereira, 14 - Vila Matilde, S|(11) 2654-3005
+ZL|MOB Vila Matilde|Apartment complex|MOB Vila Matilde - R. Monsenhor Francisco de Paula, 385 - Vila Aricanduva, São Paulo - SP,|
+ZL|Seven Micromarket|Market|Seven Micromarket - R. Santa Lina - Vila Prudente, São Paulo - SP, 03131-060|(11) 94494-1252
+ZL|Av. Melchert, 905|Bus stop|Av. Melchert, 905 - Vila Matilde, São Paulo - SP, 03508-000|
+ZL|Sonda Supermercados|Supermarket|Sonda Supermercados - R. Cap. Pacheco e Chaves, 500 - Vila Prudente, São Paulo - SP, 03126|(11) 2132-0800
+ZL|Pomar da Vila - Antônio de Barros|Supermarket|Pomar da Vila - Antônio de Barros - R. Antônio de Barros, 277 - Maranhão, São Paulo - SP, |(11) 2206-7880
+ZL|Supermercado Dona Maria|Supermarket|Supermercado Dona Maria - Rua Itapiji, 115 - Vila Prudente, São Paulo - SP, 03193-010|(11) 2965-0596
+ZL|Swift - Vila Prudente|Butcher shop|Swift - Vila Prudente - Rua Orfanato, 162 - C 164 - Vila Prudente, São Paulo - SP, 03131-0|0800 400 2892
+ZL|Eletrônica Marcon ltda|Electronics store|Eletrônica Marcon ltda - R. Serra de Jairé, 1574 - Quarta Parada, São Paulo - SP, 03175-00|(11) 2605-4492
+ZL|M.J. Materiais para Construção|Building materials sto|M.J. Materiais para Construção - R. Tijuco Preto, 1119 - Tatuapé, São Paulo - SP, 03316-00|(11) 2574-6547
+ZL|Distribuidora De Agua Vila Prudente|Bottled water supplier|Distribuidora De Agua Vila Prudente - R. Cavour, 673 - Vila Prudente, São Paulo - SP, 0313|(11) 2367-7932
+ZL|Chaparral Embalagens|Packaging supply store|Chaparral Embalagens - Rua Monte Serrat, 541 - Tatuapé, São Paulo - SP, 03312-000|(11) 2295-1990
+ZL|Celmar Comercial|Tool store|Celmar Comercial - Av. Condessa Elizabeth de Robiano, 930 - Tatuapé, São Paulo - SP, 03074|(11) 2095-3100
+ZL|Preço Baixo Suplementos - Tatuapé|Vitamin & supplements |Preço Baixo Suplementos - Tatuapé - R. Emília Marengo, 57 - Tatuapé, São Paulo - SP, 03336|(11) 91708-7863
+ZL|Zona Led - Elétrica, Ferramentas, Áudio e vídeo e Informátic|Electrical supply stor|Zona Led - Elétrica, Ferramentas, Áudio e vídeo e Informática - R. Tuiuti, 2481 - Tatuapé,|(11) 2225-0900
+ZL|Condominium Unique Vila Prudente|Condominium complex|Condominium Unique Vila Prudente - Rua Ettore Ximenes, 300 - Vila Prudente, São Paulo - SP|(11) 99719-1179
+ZL|Depósito Durso|Building materials sto|Depósito Durso - R. Apucarana, 1134 - Vila Gomes Cardim, São Paulo - SP, 03311-001|(11) 4801-7945
+ZL|Residential Condominium New Horizon|Condominium complex|Residential Condominium New Horizon - R. Falchi Gianini, 247 - Vila Prudente, São Paulo - |(11) 2021-7780
+ZL|Pomar & Cia|Fruit and vegetable st|Pomar & Cia - R. José Mascarenhas, 1262 - Vila Matilde, São Paulo - SP, 03515-000|(11) 2671-6271
+ZL|Supermercado Massaky|Market|Supermercado Massaky - Av. Marcondes de Brito, 506 - Chácara Seis de Outubro, São Paulo - |(11) 96962-5555
+ZL|Mini Market Rosa De Saron|Supermarket|Mini Market Rosa De Saron - R. José Mascarenhas, 653 - salas 4/5/6/8 - Vila Matilde, São P|(11) 2503-2300
+ZL|Atacadão da Carne|Cold cut store|Atacadão da Carne - R. Dona Matilde, 624 - Vila Matilde, São Paulo - SP, 03512-000|(11) 2651-1981
+ZL|Mercearia e Casa de Carnes Montalegre|Market|Mercearia e Casa de Carnes Montalegre - Av. Marcondes de Brito, 1484 - Chácara Seis de Out|(11) 2651-7045
+ZL|OXXO - Melchert|Market|OXXO - Melchert - Av. Melchert, 1039 - Vila Matilde, São Paulo - SP, 03508-000|0800 747 6996
+ZL|Dia Supermercado|Supermarket|Dia Supermercado - R. Dona Matilde, 509 - Vila Matilde, São Paulo - SP, 03512-000|0800 723 1470
+ZL|Chama Supermercados - Vila Dalila|Supermarket|Chama Supermercados - Vila Dalila - Av. Waldemar Carlos Pereira, 76 - Vila Talarico, São P|(11) 2654-0432
+ZL|Swift - Vila Matilde|Butcher shop|Swift - Vila Matilde - R. Dona Matilde, 659 - Vila Matilde, São Paulo - SP, 03512-000|0800 400 2892
+ZL|Shell Select|Convenience store|Shell Select - Av. Antônio Estevão de Carvalho, 28 - Cidade Patriarca, São Paulo - SP, 035|0800 728 1616
+ZL|Senhor Smart – São Paulo/SP (Vila Matilde)|Mobile phone repair sh|Senhor Smart – São Paulo/SP (Vila Matilde) - R. Dona Matilde, 666 - Lj 03 - Vila Matilde, |(11) 98823-6722
+ZL|Empório di Palermo|Liquor store|Empório di Palermo - Av. Melchert, 938 - Vila Matilde, São Paulo - SP, 03508-000|(11) 99504-0498
+ZL|Condomínio Liber Park – Vila Matilde|Townhouse complex|Condomínio Liber Park – Vila Matilde - Av. Dr. Bernardino Brito Fonseca de Carvalho, 1661 |(11) 94072-3199
+ZL|Mini mercado em condomínios SP - Smart Store|Market|Mini mercado em condomínios SP - Smart Store - R. Itogapuque, 177 - Vila Carrão, São Paulo|(11) 98947-1304
+ZL|Municipal Mercadão of Guaianases - Leonor Quadros|Fruit and vegetable st|Municipal Mercadão of Guaianases - Leonor Quadros - Praça Presidente Getúlio Vargas, s/n -|
+ZL|Armazém Solidário Guaianases|Market|Armazém Solidário Guaianases - Praça Presidente Vargas, Sem Número - Guaianases, São Paulo|
+ZL|Emporium Smart Carrão|Market|Emporium Smart Carrão - R. Francisca de Paula, 302 - Vila Carrão, São Paulo - SP, 03450-00|(11) 94475-9138
+ZL|Market4u|Market|Market4u - Av. Nellusco Lourenço Boratto, 88 - Cezar de Souza, Mogi das Cruzes - SP, 08820|
+ZL|Garoto Mercadinho|Supermarket|São Paulo, Vila Carrão, Av. Guilherme Giorgi, Garoto Mercadinho邮政编码: 03422-000|(11) 2941-3337
+ZL|Mercado Brisa|Market|Mercado Brisa - R. Rogério Giorgi, 316 - Vila Carrão, São Paulo - SP, 03431-000|(11) 2528-1334
+ZL|Mercado Popular|Market|Mercado Popular - R. Eng. Pegado, 747 - Vila Carrão, São Paulo - SP, 03430-003|(11) 2295-1174
+ZL|Mercadinho Compra Feliz|Supermarket|Mercadinho Compra Feliz - R. Antônio de Barros, 2473 - Vila Carrão, São Paulo - SP, 03401-|(11) 2093-0532
+ZL|Sonda Supermercados - Vila Carrão|Supermarket|Sonda Supermercados - Vila Carrão - Av. Conselheiro Carrão, 2255 - Vila Carrão, São Paulo |(11) 2588-4350
+ZL|Mercado Rosa de Saron|Market|Mercado Rosa de Saron - R. Dulce, 435 - Vila Carrão, São Paulo - SP, 03427-040|(11) 2093-2111
+ZL|OXXO - Barros Prime|Market|OXXO - Barros Prime - R. Antônio de Barros, 2573 - Vila Carrão, São Paulo - SP, 03401-001|0800 747 6996
+ZL|Mini Extra|Supermarket|Mini Extra - R. Taubaté, 300 - Vila Fernandes, São Paulo - SP, 03433-000|0800 779 6761
+ZL|GAME MIX|Video game store|GAME MIX - R. Antônio de Barros, 1993 - Vila Carrão, São Paulo - SP, 03401-001|(11) 2091-5699
+ZL|Fábrica de Colchões e Travesseiros Victorino LTDA|Mattress store|Fábrica de Colchões e Travesseiros Victorino LTDA - R. Antônio de Barros, 2799 - 2801 - Vi|(11) 2673-7455
+ZL|Urizun Produtos Orientais+大米|Japanese grocery store|Urizun Produtos Orientais+大米 - Av. Conselheiro Carrão, 2673 - Vila Carrão, São Paulo - SP,|(11) 2092-6191
+ZL|Drogaria São Paulo|Drug store|Drogaria São Paulo - Mzn -Pav Superior, R. Antônio de Barros, 2417 - 2427 - 2411 - Vila Ca|(11) 2091-7844
+ZL|Indiana Moto Sport|Motorcycle dealer|Indiana Moto Sport - Av. Conselheiro Carrão, 519 - Vila Carrão, São Paulo - SP, 03403-001|(11) 2090-8875
+ZL|Cartão de Todos - São Paulo (Tatuapé)|Discount store|Cartão de Todos - São Paulo (Tatuapé) - R. Icém, 48 - Cidade Mãe do Céu, São Paulo - SP, 0|(11) 2095-8380
+ZL|Shopping da Utilidade - São Paulo Vila Carrão|Variety store|Shopping da Utilidade - São Paulo Vila Carrão - Av. Conselheiro Carrão, 2207 - Vila Carrão|(11) 99428-6107
+ZL|Varanda Gourmet Concept|Grill store|Varanda Gourmet Concept - Av. Conselheiro Carrão, 250 - Tatuapé, São Paulo - SP, 03402-000|(11) 2337-9414
+ZL|Potecar Auto Partes|Auto parts store|Potecar Auto Partes - R. Antônio de Barros, 961 - Chácara Califórnia, São Paulo - SP, 0340|(11) 2090-0770
+ZL|OXXO - Leme|Market|OXXO - Leme - R. Antônio de Barros, 1362 - Tatuapé, São Paulo - SP, 03401-001|0800 747 6996
+ZL|Formula Motors - Concessionária de Carros|Used car dealer|Formula Motors - Concessionária de Carros - Av. Conselheiro Carrão, 356 - Chácara Califórn|(11) 2309-6507
+ZL|Condo Sea Way|Condominium complex|Condo Sea Way - Alameda das Boninas, 299 - Mirandópolis, São Paulo - SP, 04049-060|
+ZL|CONVENIÊNCIA|Convenience store|CONVENIÊNCIA - R. Manilha, 350 - Vila Carrão, São Paulo - SP, 03445-050|
+ZL|Residencial Boulevard de France|Condominium complex|Residencial Boulevard de France - R. Baía Grande, 744 - Vila Prudente, São Paulo - SP, 032|(11) 2341-6261
+ZL|Rede Plus de Supermercados - Engenheiro - 24 horas|Supermarket|Rede Plus de Supermercados - Engenheiro - 24 horas - Av. Eng. Caetano Álvares, 4522 - Imir|(11) 3526-5904
+ZL|Vn Vitacon Vergueiro|Condominium complex|Vn Vitacon Vergueiro - Rua Vergueiro, 1009 - Liberdade, São Paulo - SP, 01504-001|
+ZL|Condomínio Modena|Condominium complex|Condomínio Modena - R. Figueira da Polinésia, 825 - Jardim Matarazzo, São Paulo - SP, 0381|
+ZL|Condomínio Residencial Portal da Vila Prudente|Condominium complex|Condomínio Residencial Portal da Vila Prudente - R. Costa Barros, 1976 - Vila Alpina, São |(11) 2912-3688
+ZL|Minuto Pão de Açúcar|Supermarket|Minuto Pão de Açúcar - R. Leais Paulistanos, 288 - Ipiranga, São Paulo - SP, 04202-010|0800 779 6761
+ZL|GUERREIRO Materiais para Construção|Building materials sto|GUERREIRO Materiais para Construção - R. Azevedo Soares, 2231 - Tatuapé, São Paulo - SP, 0|(11) 2092-4121
+ZL|Mini Mercadinho Jardim Guaianases|Supermarket|Mini Mercadinho Jardim Guaianases - R. José Francisco Moreira, 126 - Jardim Guaianazes, Sã|
+ZL|Mini mercado JM|Market|Mini mercado JM - Av. Água Vermelha, 69a - Parque Guaianazes, São Paulo - SP, 08431-470|(11) 2511-5163
+ZL|Anjos Colchões & Sofás|Mattress store|Anjos Colchões & Sofás - R. Itapura, 873 - Vila Gomes Cardim, São Paulo - SP, 03310-000|(11) 2097-5170
+ZL|FINIT Condomínios|Condominium complex|FINIT Condomínios - R. Cantagalo, 692 - Tatuapé, São Paulo - SP, 03319-000|(11) 2091-0101
+ZL|Minimercado Vila Iolanda|Supermarket|Minimercado Vila Iolanda - R. Manuel da Mota Coutinho, 998 - Lageado, São Paulo - SP, 0845|
+ZL|Villa Urbana|Clothing store|Villa Urbana - Rua Domingos Agostim, 91 - Lj 342 - Piso Superior - Tatuapé, São Paulo - SP|(11) 94721-3796
+ZL|Loja Zero lactose|Supermarket|Loja Zero lactose - R. Itapeti, 430 - Tatuapé, São Paulo - SP, 03324-002|(11) 99108-0774
+ZL|Authentic Feet Shopping Metrô Boulevard Tatuapé|Shoe store|Shopping Metrô Boulevard Tatuapé - R. Gonçalves Crespo, 78 - Loja 210 - Tatuapé, São Paulo|(11) 4709-1979
+ZL|Tatuapé Conceito|Clothing store|Tatuapé Conceito - R. Tuiuti, 2636 - Tatuapé, São Paulo - SP, 03307-005|(11) 2296-6763
+ZL|Big Light|Lighting store|Big Light - R. Serra de Botucatu, 321 - Tatuapé, São Paulo - SP, 03317-000|(11) 98986-3375
+ZL|Trem di Cumê - Cafeteria & Empório Mineiro|Cosplay cafe|Trem di Cumê - Cafeteria & Empório Mineiro - R. Martim Soares, 264 - Tatuapé, São Paulo - |(11) 2091-0274
+ZL|Don Juan Charutos e Lounge Tatuapé|Tobacco shop|Don Juan Charutos e Lounge Tatuapé - R. Azevedo Soares, 959 - Vila Gomes Cardim, São Paulo|(11) 2091-2621
+ZL|Supermercado Barbosa|Supermarket|Supermercado Barbosa - R. Abel Tavares, 1149 - Jardim Belem, São Paulo - SP, 03810-110|(11) 2214-6660
+ZL|Supermercado Central de São Mateus - Smart Supermercados|Supermarket|Supermercado Central de São Mateus - Smart Supermercados - Av. Mateo Bei, 1925 - Parque Co|(11) 2962-2374
+ZL|São Jorge Minimercado e Distribuidora de Bebidas|Market|São Jorge Minimercado e Distribuidora de Bebidas - R. Dr. Edmur Whitaker, 398 - Cidade São|(11) 2014-9194
+ZL|Mini Market D Lucas|Market|Mini Market D Lucas - R. Calixto, 197 - Cidade Satelite Santa Barbara, São Paulo - SP, 083|(11) 2015-1315
+ZL|Mini Mercado São Matheus|Market|Mini Mercado São Matheus - Av. Maria Cursi, 414 - Cidade São Mateus, São Paulo - SP, 03962|(11) 2011-7666
+ZL|mercadinho matarazzo|Supermarket|mercadinho matarazzo - 03813-120, R. Coralina, 115-129 - Jardim Matarazzo, São Paulo - SP,|(11) 97801-2913
+ZL|SuperGames - Tatuapé|Video game store|SuperGames - Tatuapé - R. Antônio de Barros, 1334 - Vila Gomes Cardim, São Paulo - SP, 034|(11) 96361-5453
+ZL|Mercadinho Marian|Market|Mercadinho Marian - R. Diamante Preto, 126 - Tatuapé, São Paulo - SP, 03405-000|(11) 2294-3185
+ZL|Lopes Supermercados|Grocery store|Lopes Supermercados - R. São Jorge, 168 - Parque São Jorge, São Paulo - SP, 03087-000|(11) 2225-8350
+ZL|D/Home Tatuapé|Condominium complex|D/Home Tatuapé - R. André Vidal, 21 - Lj 2 - Tatuapé, São Paulo - SP, 03065-070|(11) 99881-0124
+ZL|Dia Supermercado|Supermarket|Dia Supermercado - R. Serra de Japi, 926 - Vila Gomes Cardim, São Paulo - SP, 03309-000|0800 723 1470
+ZL|Pão de Açúcar|Supermarket|Pão de Açúcar - R. Serra de Japi, 647 - Vila Gomes Cardim, São Paulo - SP, 03310-000|0800 779 6761
+ZL|Condomínio Splendor Square | Tatuapé|Condominium complex|Condomínio Splendor Square | Tatuapé - R. Santa Elvira, 149 - Tatuapé, São Paulo - SP, 030|(11) 93323-9467
+ZL|Mini Seoul K-Conveniência|Convenience store|Mini Seoul K-Conveniência - R. Itapura, 1174 - Tatuapé, São Paulo - SP, 03310-000|(11) 91993-1436
+ZL|Cury Dez Tatuapé|Apartment building|Cury Dez Tatuapé - Av. Celso Garcia, 6011 - Tatuapé, São Paulo - SP, 03063-000|(11) 94749-2881
+ZL|Express by Daki - Tatuapé|Convenience store|Express by Daki - Tatuapé - Rua Monte Serrat, 413 - Tatuapé, São Paulo - SP, 03312-000|
+ZL|Residencial Privilege Tatuapé|Condominium complex|Residencial Privilege Tatuapé - R. Santa Catarina, 541 - Parque São Jorge, São Paulo - SP,|
+ZN|Mini Mercado e Padaria Santana|Market|Mini Mercado e Padaria Santana - Av. Jornalista Roberto Marinho, 3790 - Cidade Monções, Sã|
+ZN|supermercado santana|Market|supermercado santana - R. Conselheiro Moreira de Barros, 1414 - Lauzane Paulista, São Paul|(11) 94943-2881
+ZN|Empório Santaninha|Market|Empório Santaninha - R. Conselheiro Moreira de Barros, 1414 - Santana, São Paulo - SP, 024|(11) 94943-2881
+ZN|Mercadinho Jardim São Paulo|Market|Mercadinho Jardim São Paulo - R. Carlos de Laet, 13 - Jardim Sao Paulo(Zona Norte), São Pa|(11) 2959-8515
+ZN|St. Marche|Supermarket|St. Marche - R. Voluntários da Pátria, 3314 - Santana, São Paulo - SP, 02402-300|(11) 4040-2543
+ZN|Mercado Santanna|Market|Mercado Santanna - R. Barra do Tibagi, 955 - Bom Retiro, São Paulo - SP, 01128-000|(11) 3331-1178
+ZN|MERCADINHO Santana|Grocery store|MERCADINHO Santana - Mairiporã, SP, 07600-000|
+ZN|MERCADINHO SANTANA|Grocery store|MERCADINHO SANTANA - R. Alfredo Lúcio, 485 - Vila Teresinha, São Paulo - SP, 02853-000|
+ZN|CONDOMÍNIO SANTANA|Building|CONDOMÍNIO SANTANA - R. Cel. Vieira de Castro, 76 - Imirim, São Paulo - SP, 02466-110|
+ZN|Condomínio|Apartment building|Condomínio - R. Dr. Guilherme Cristoffel - Santana, São Paulo - SP, 02402-000|
+ZN|Mercado Municipal de Tucuruvi|Produce market|Mercado Municipal de Tucuruvi - Av. Nova Cantareira, 1686 - Tucuruvi, São Paulo - SP, 0233|(11) 3315-9444
+ZN|Mercanorte Minimercado|Supermarket|Mercanorte Minimercado - Av. Cel. Sezefredo Fagundes, 1562 - Tucuruvi, São Paulo - SP, 023|(11) 95559-2053
+ZN|Ricoy Supermercados|Grocery store|Ricoy Supermercados - Tucuruvi, São Paulo - SP, 02340-000|
+ZN|Mercearia 153|Market|Mercearia 153 - Rua Pataíba, 153 - Tucuruvi, São Paulo - SP, 02342-040|(11) 2953-5663
+ZN|Trimais Places|Grocery store|Trimais Places - Av. Tucuruvi, 220 - Tucuruvi, São Paulo - SP, 02304-000|(11) 2234-8200
+ZN|Assaí Atacadista|Wholesaler|Assaí Atacadista - Av. Cel. Sezefredo Fagundes, 535 - Tucuruvi, São Paulo - SP, 02340-000|(11) 2262-9830
+ZN|Red Supermercado|Supermarket|Red Supermercado - Av. Nova Cantareira, 3381 - Tucuruvi, São Paulo - SP, 02341-001|(11) 3297-0341
+ZN|Conveniência|Convenience store|Conveniência - Av. Cel. Sezefredo Fagundes, 251 - Tucuruvi, São Paulo - SP, 02306-000|(11) 2953-7776
+ZN|Fun Games Tucuruvi|Video game store|Fun Games Tucuruvi - Av. Tucuruvi, 265 - Tucuruvi, São Paulo - SP, 02305-000|(11) 2996-7017
+ZN|MercadoCar Matriz|Corporate office|MercadoCar Matriz - Av. Nova Cantareira, 2203 - Tucuruvi, São Paulo - SP, 02331-003|(11) 2206-5000
+ZN|Peixaria Hamada|Fish store|Peixaria Hamada - Av. Nova Cantareira, 1686 - Tucuruvi, São Paulo - SP, 02330-002|(11) 2203-2105
+ZN|Adega Biervino|Wine store|Mercado Tucuruvi - Av. Nova Cantareira, 1686 - Box 5 - Tucuruvi, São Paulo - SP, 02331-003|(11) 2261-3012
+ZN|Eletrônica Tucuruvi|Store|Eletrônica Tucuruvi - R. Domingos Calheiros, 220 - Tucuruvi, São Paulo - SP, 02303-100|(11) 99689-1376
+ZN|Armazem Francesco|Health food store|Armazem Francesco - Av. Cel. Sezefredo Fagundes, 600 - Tucuruvi, São Paulo - SP, 02306-001|(11) 95552-4719
+ZN|Mini Mercado In Casa Store|Condominium complex||
+ZN|Rede Casa Nobre - Tucuruvi|Furniture store|Rede Casa Nobre - Tucuruvi - R. Domingos Calheiros, 112 - Tucuruvi, São Paulo - SP, 02303-|(11) 2206-1328
+ZN|Tereza Presentes|Gift shop|Tereza Presentes - Av. Nova Cantareira, 1686 - Tucuruvi, São Paulo - SP, 02330-002|(11) 2262-5163
+ZN|Dulkee|Animal feed store|Dulkee - Av. Nova Cantareira, 2756 - Lj 03 - Tucuruvi, São Paulo - SP, 02305-000|(11) 99361-9244
+ZN|Banco 24h|ATM|Banco 24h - Av. Gen. Ataliba Leonel, 3482-3496 - Tucuruvi, São Paulo - SP, 02242-002|
+ZN|Mercadinho Econômico Vila Guilherme|Supermarket|Mercadinho Econômico Vila Guilherme - Av. Ulisses Guimarães, 1865 - Vila Guilherme, Franci|(11) 4488-6597
+ZN|Vila Guilherme||São Paulo|
+ZN|Mercadinho|Supermarket|Mercadinho - R. Maria Cândida, 849 - Vila Guilherme, São Paulo - SP, 02071-011|
+ZN|Loja RP Store|Condominium complex|Loja RP Store - R. Henrique Felipe da Costa, 555 - Vila Guilherme, São Paulo - SP, 02054-0|(11) 99720-6379
+ZN|Emporio Casa Verde|Market|Emporio Casa Verde - Rua Carlos Belmiro Correia, 435 - Parque Peruche, São Paulo - SP, 025|(11) 94204-4787
+ZN|Market4u Campinas|Market|Market4u Campinas - Av. Dermival Bernardes Siqueira, 2175 - 13049-252 - Swiss Park, Campin|(11) 97493-1939
+ZN|Market4U|Store|Market4U - Estr. Mun. Bela Vista, 917 - And 1 - Alphaville, Santana de Parnaíba - SP, 0653|
+ZN|Mini Extra|Supermarket|Mini Extra - Av. Casa Verde, 490 - Casa Verde, São Paulo - SP, 02520-000|0800 779 6761
+ZN|Supermercado da Freguesia - Loja 1|Supermarket|Supermercado da Freguesia - Loja 1 - Av. Itaberaba, 812 - Freguesia do Ó, São Paulo - SP, |(11) 3992-4466
+ZN|Pegaê Market - Mercado Autônomo para Condomínios|Market|Pegaê Market - Mercado Autônomo para Condomínios - R. Domenico Ferrara, 380 - Sala A - Cid|(11) 97130-8563
+ZN|Freguesia do Ó||São Paulo|
+ZN|Supermercado da Freguesia - Loja 2 - Pirituba|Supermarket|Supermercado da Freguesia - Loja 2 - Pirituba - R. Rosálio José da Conceição, 82 - Vila Pi|(11) 3992-4466
+ZN|Veritá Residencial Freguesia|Condominium complex|Veritá Residencial Freguesia - R. Balsa, 682 - Freguesia do Ó, São Paulo - SP, 02910-000|(11) 3935-3500
+ZN|Mercado Rio Verde|Grocery store|Mercado Rio Verde - R. Jaguarurama, 1 - Freguesia do Ó, São Paulo - SP, 02964-010|
+ZN|OXXO - Conejo|Market|OXXO - Conejo - Av. Santa Marina, 2444 - Freguesia do Ó, São Paulo - SP, 02732-040|0800 747 6996
+ZN|Reluz|Store|Reluz - R. Antonieta Leitão, 227 - Freguesia do Ó, São Paulo - SP, 02925-160|
+ZN|Condomínio Matriz Freguesia do Ó|Apartment complex|Condomínio Matriz Freguesia do Ó - R. da Bica, 290 - Freguesia do Ó, São Paulo - SP, 02925|(11) 3198-7555
+ZN|Sonda Supermercados - Itaberaba|Supermarket|Sonda Supermercados - Itaberaba - Av. Itaberaba, 1853 - Freguesia do Ó, São Paulo - SP, 02|(11) 2132-0950
+ZN|Mercadinho Xodó - Doces Baiano|Candy store|Mercadinho Xodó - Doces Baiano - R. Piqueri, 42 - Freguesia do Ó, São Paulo - SP, 02925-07|(11) 99247-1031
+ZN|Mais Mercado|Supermarket|Mais Mercado - R. Jacaré Copaíba, 194 - Freguesia do Ó, São Paulo - SP, 02965-170|
+ZN|Mini Mercado Santa Clara Limitada|Supermarket|Mini Mercado Santa Clara Limitada - R. Cel. Tristão, 16 - Freguesia do Ó, São Paulo - SP, |
+ZN|Armazém Solidário Estrada do Sabão|Grocery store|Armazém Solidário Estrada do Sabão - Estr. do Sabão, 806 - Vila Maristela, São Paulo - SP,|
+ZN|Aurélio Pereira Andrade|Supermarket|Aurélio Pereira Andrade - Brasilândia, São Paulo - SP, 02675-031|
+ZN|Network Plus Supermarkets|Supermarket|Network Plus Supermarkets - R. Parapuã, 1729 - Brasilândia, São Paulo - SP, 02831-001|(11) 3924-2058
+ZN|Supermercado Kanashiro|Supermarket|Supermercado Kanashiro - R. Paulo Garcia Aquiline, 510 - Brasilândia, São Paulo - SP, 0284|(11) 3851-4233
+ZN|Roldão Atacadista|Supermarket|Roldão Atacadista - R. Domingos Vega, 47 - Brasilândia, São Paulo - SP, 02837-000|(11) 3922-2510
+ZN|Extra Mercado|Supermarket|Extra Mercado - R. Parapuã, 1000 - Brasilândia, São Paulo - SP, 02831-000|0800 779 6761
+ZN|Supermercado sa|Supermarket|Supermercado sa - R. Paramirim, 251 - Brasilândia, São Paulo - SP, 02848-000|(11) 3921-7326
+ZN|Mercearia Brito|Market|Mercearia Brito - Rua Angaí, 167 - Brasilândia, São Paulo - SP, 02844-100|(11) 97642-1241
+ZN|Lojão Ede|Discount store|Lojão Ede - R. Parapuã, 1922 - Brasilândia, São Paulo - SP, 02831-001|(11) 98153-0858
+ZN|Magazine Du Boom|Variety store|Magazine Du Boom - R. Parapuã, 1641 - Brasilândia, São Paulo - SP, 02831-001|(11) 94253-6449
+ZN|Comercial Brasilândia de Ferragens|Building materials sto|Comercial Brasilândia de Ferragens - R. Parapuã, 1827 - Brasilândia, São Paulo - SP, 02831|(11) 3924-0429
+ZN|MERCADO E PADARIA FAMÍLIA|Grocery store|MERCADO E PADARIA FAMÍLIA - R. Joaquim Ferreira da Rocha, 496 - Brasilândia, São Paulo - S|
+ZN|Mercearia tiro ao pombo|Market|Mercearia tiro ao pombo - Rua Tiro ao Pombo, 243 - Brasilândia, São Paulo - SP, 02844-060|
+ZN|MB FERREIRA MERCADINHOS|Traditional market|MB FERREIRA MERCADINHOS - Av. Albert Bartholome, 143 - Jardim das Vertentes, São Paulo - S|(11) 96873-4717
+ZN|Lojasmel Brasilândia|Variety store|Lojasmel Brasilândia - R. Parapuã, 1757 - Brasilândia, São Paulo - SP, 02831-001|
+ZN|TRELAC - TRÊS BARRAS LÁCTEOS BRASIL - CD|Store|TRELAC - TRÊS BARRAS LÁCTEOS BRASIL - CD - R. Parapuã, 1340 - Brasilândia, São Paulo - SP,|(11) 3922-9000
+ZN|Praça do Supermercado Kanashiro|Grocery store|Praça do Supermercado Kanashiro - R. Paulo Garcia Aquiline, 423c - Brasilândia, São Paulo |(11) 98843-8825
+ZN|Caedu Moda - Brasilândia R. Parapuã|Clothing store|Caedu Moda - Brasilândia R. Parapuã - R. Parapuã, 1774 - Brasilândia, São Paulo - SP, 0285|(11) 3738-2101
+ZN|Armazem Rota dos Grãos Produtos Naturais Brasilândia|Health food store|Armazem Rota dos Grãos Produtos Naturais Brasilândia - R. Parapuã, 1519 - Brasilândia, São|(11) 2613-1422
+ZN|Mercearia|Market|Mercearia - Rua Tiro ao Pombo, 402 - Brasilândia, São Paulo - SP, 02844-060|
+ZN|Mercadinho Giacomo|Supermarket|Mercadinho Giacomo - R. Joaquim Ferreira da Rocha, 475 - Brasilândia, São Paulo - SP, 0284|
+ZN|Brasilândia||São Paulo|
+ZN|Brasilândia||São Paulo|
+ZN|Mercadinho Aí Sim!|Market|Mercadinho Aí Sim! - Av. Paulo Lincoln do Valle Pontin, 349 - Jaçanã, São Paulo - SP, 0227|(11) 98571-9337
+ZN|Jaçanã||São Paulo|
+ZN|Mercado VILA MARIA|Supermarket|Mercado VILA MARIA - R. Léia Cristina Coneglian Iwazaki, 35 - Nucleo Hab. Jose Teruel Mart|
+ZN|Market Small Vila Andrade [Atend. Privado] Minimercados Autô|Convenience store|Market Small Vila Andrade [Atend. Privado] Minimercados Autônomos para Condomínios - R. Ce|(11) 94326-1000
+ZN|Santa Maria Supermercado|Supermarket|Santa Maria Supermercado - Av. Guilherme Cotching, 1310 - Vila Maria, São Paulo - SP, 0211|(11) 2207-4716
+ZN|Mercadinho Vila Maria|Supermarket|Mercadinho Vila Maria - R. Minas Gerais, 329 - Vila Maria, São José dos Campos - SP, 12209|(12) 3322-0918
+ZN|Vila Maria||São Paulo|
+ZN|Mercado Santa Maria|Market|Mercado Santa Maria - Tv. Amélia Diniz Antas, 91 - Jardim Palmares (Zona Norte), São Paulo|(11) 2206-2558
+ZN|Mercadinho Vila Maria|Supermarket|Mercadinho Vila Maria - Rua Magarinos Torres, 885 - Vila Maria, São Paulo - SP, 02119-001|(11) 96267-1366
+ZN|Market Vila Maria|Grocery store|Market Vila Maria - Av. Guilherme Cotching, 954 - Vila Maria, São Paulo - SP, 02113-012|(11) 99807-4449
+ZN|Mercado da Vila|Supermarket|Mercado da Vila - R. São Marcelo, 25 - Vila Gustavo, São Paulo - SP, 02250-050|
+ZN|Mercado & Atacado|Market|Mercado & Atacado - R. dos Figos, 294 - Conj. Promorar Vila Maria III, São Paulo - SP, 021|
+ZN|Mercadinho Da Vila|Supermarket|Mercadinho Da Vila - Rua Cachoeira do Arari, 99A - Vila Leonor, São Paulo - SP, 02071-000|(11) 99180-0048
+ZN|Mercadinho Menu|Market|Mercadinho Menu - R. dos Figos, 294 - Conj. Promorar Vila Maria III, São Paulo - SP, 02168|(11) 95250-3718
+ZN|Mercadinho Bolivia|Market|Mercadinho Bolivia - R. São Felipe, 51 - Parque Vila Maria, São Paulo - SP, 02169-190|(11) 2955-9938
+ZN|Mercadinho Super Família|Supermarket|Mercadinho Super Família - R. Dr. Renato Maia, 38 - Jardim Jaú (Zona Leste), São Paulo - S|
+ZN|Extra Mercado|Supermarket|Extra Mercado - R. Curuçá, 776 - Vila Maria, São Paulo - SP, 02120-000|0800 779 6761
+ZN|Hortfruti|Produce market|Hortfruti - R. Queirós Veloso, 21 - Vila Maria, São Paulo - SP, 02168-001|(11) 99399-3097
+ZN|Supermarket Alto Mandaqui|Supermarket|Supermarket Alto Mandaqui - Av. Zumkeller, 193 - Mandaqui, São Paulo - SP, 02420-000|(11) 2231-8506
+ZN|Hortifrutti Mandaqui|Produce market|Hortifrutti Mandaqui - Rua Deputado Gouvea Franco, 3 - Parque Mandaqui, São Paulo - SP, 02|(11) 2247-6111
+ZN|Mercado Irmãos Nunes (Pequeno)|Supermarket|Mercado Irmãos Nunes (Pequeno) - R. Maracás, 315 - Jardim Pres. Dutra, Guarulhos - SP, 071|(11) 2431-7589
+ZN|Mercadinho Fernag|Supermarket|Mercadinho Fernag - R. Amélia Rodrigues, 541 - Jardim Pres. Dutra, Guarulhos - SP, 07172-1|(11) 3820-2841
+ZN|negociosdeecommerce|Chinese supermarket|negociosdeecommerce - R. Amélia Rodrigues - Jardim Pres. Dutra, Guarulhos - SP, 07172-120|(11) 93011-4601
+ZN|Vila Lego Boulevard - Centro Comercial|Business center|Vila Lego Boulevard - Centro Comercial - R. Amélia Rodrigues, 254 - Jardim Pres. Dutra, Gu|(11) 98704-7542
+ZN|Mini mercado Kotinda|Market|Mini mercado Kotinda - R. Kotinda, 453 - Jardim Felicidade(Zona Norte), São Paulo - SP, 02|
+ZN|Supermercado Avila|Supermarket|Supermercado Avila - R. Mateus Leme, 15 - Sl 08 - Mandaqui, São Paulo - SP, 02408-080|(11) 96364-8658
+ZN|Red Supermercados|Supermarket|Red Supermercados - Av. Eulina, 143 - Limão, São Paulo - SP, 02755-140|(11) 3791-6977
+ZN|Mercadinho Dinna|Market|Mercadinho Dinna - Av. Dep. Emílio Carlos, 2106 - Limão, São Paulo - SP, 02720-200|(11) 96713-6089
+ZN|Supermercado Chinen|Supermarket|Supermercado Chinen - Av. Dep. Emílio Carlos, 1129 - Limão, São Paulo - SP, 02721-100|(11) 3931-5691
+ZN|Verdim Hortifruti - Loja Limão|Fruit and vegetable st|Verdim Hortifruti - Loja Limão - Av. Dep. Emílio Carlos, 792 - Limão, São Paulo - SP, 0272|(11) 97794-9049
+ZN|Mercadinho l c i|Market|Mercadinho l c i - R. das Pedras, 522 - Jardim Paulistano (Zona Norte), São Paulo - SP, 02|(11) 3974-3589
+ZN|Supermercado Red - Limão|Supermarket|Supermercado Red - Limão - Av. Antônio Munhoz Bonilha, 1158 - Vila Palmeiras, São Paulo - |(11) 3932-7873
+ZN|JSA Market | Mini Mercados Autônomos|Supermarket|JSA Market | Mini Mercados Autônomos - Av. Mandaqui, 122 - Limão, São Paulo - SP, 02550-03|(11) 91459-5072
+ZN|Mercado|Store|Mercado - Limão, São Paulo - SP, 02720-100|
+ZN|Rede Plus de Supermercados - Inajar - 24 horas|Supermarket|Rede Plus de Supermercados - Inajar - 24 horas - Av. Inajar de Souza, 1857 - Limão, São Pa|(11) 3526-5904
+ZN|Mercado Brasil Online|Supermarket|Mercado Brasil Online - Rua Nicolino Stoffa, 21 - Limão, São Paulo - SP, 02550-020|(11) 95222-0306
+ZN|Dia Supermercado|Supermarket|Dia Supermercado - Av. Gaspar Vaz da Cunha, 8 - Limão, São Paulo - SP, 02559-010|0800 723 1470
+ZN|Dia Supermercado|Supermarket|Dia Supermercado - Av. Dep. Emílio Carlos, 520 - Limão, São Paulo - SP, 02720-000|0800 723 1470
+ZN|Doceira Innocêncio|Candy store|Doceira Innocêncio - Av. Dep. Emílio Carlos, 2075 - Limão, São Paulo - SP, 02721-100|(11) 3936-1783
+ZN|Village Building Materials and Finish - Shop lemon|Building materials sto|Village Building Materials and Finish - Shop lemon - Av. Dep. Emílio Carlos, 1876 - Limão,|(11) 3955-4488
+ZN|Italinea|Furniture store|Italinea - Av. Papa João Paulo I, 3963 - Jardim Pres. Dutra, Guarulhos - SP, 07170-350|(11) 2431-3977
+ZN|Bananas Alemão|Fruit and vegetable st|Bananas Alemão - R. Cassilândia, 201 - Limão, São Paulo - SP, 02559-030|(11) 97805-1107
+ZN|Maranata Pneus | Centro Automotivo|Auto repair shop|Maranata Pneus | Centro Automotivo - Av. Papa João Paulo I, 3995 - Jardim Pres. Dutra, Gua|(11) 3988-0022
+ZN|Shell Select|Convenience store|Shell Select - Av. Prof. Celestino Bourroul, 34 - Limão, São Paulo - SP, 02710-000|0800 728 1616
+ZN|Reynal Papéis - Limão|Stationery store|Reynal Papéis - Limão - Av. Dep. Emílio Carlos, 730 - Limão, São Paulo - SP, 02721-200|(11) 3983-2754
+ZN|A Lojinha da Vila|Stationery store|A Lojinha da Vila - Av. Dep. Emílio Carlos, 1221 - Limão, São Paulo - SP, 02721-100|(11) 93205-6254
+ZN|Pirituba Municipal Market|Market|Pirituba Municipal Market - R. Almirante Isaias de Noronha, 163 - Vila Pereira Barreto, Sã|
+ZN|Real Pirituba market|Market|Real Pirituba market - Av. Agenor Couto de Magalhães, 1601 - Jardim Regina, São Paulo - SP|(11) 3901-4345
+ZN|Atacadão Pirituba|Wholesaler|Atacadão Pirituba - Av. Mutinga, 1300 - Vila Pirituba, São Paulo - SP, 05110-000|(11) 4004-8899
+ZN|Mercadinho Milênios Ltda ME|Market|Mercadinho Milênios Ltda ME - R. Lino Pinto dos Santos, 26 - Jardim Felicidade (Zona Norte|(11) 3836-4442
+ZN|Extra Mercado|Supermarket|Extra Mercado - Avenida Isaias Almirantes De Noronha, 163 - Vila Pereira Barreto, São Paul|0800 779 6761
+ZN|Da Villa minimercado|Market|Da Villa minimercado - R. Padre Mariano Ronchi, 819 - Vila Pereira Cerca, São Paulo - SP, |
+ZN|Supermercado Irmaos Kochi- mercado Rossa|Supermarket|Supermercado Irmaos Kochi- mercado Rossa - R. Maria Lúcia Duarte, 157 - Vila Pirituba, São|(11) 3903-8017
+ZN|Minas gerais|Butcher shop|Minas gerais - Rua Rodrigues Sirigueio - Vila Pirituba, São Paulo - SP, 05172-150|
+ZN|MERCADINHO R &|Supermarket|MERCADINHO R & - R. Brg. Godinho dos Santos, 336 - Vila Pirituba, São Paulo - SP, 05172-18|
+ZN|SM. Supra|Supermarket|SM. Supra - R. Alberto Veiga, 26 - Vila Pirituba, São Paulo - SP, 05172-270|(11) 3902-5702
+ZN|Mini Mercado de Mat. Utilidades|Supermarket|Mini Mercado de Mat. Utilidades - Av. Agenor Couto de Magalhães, 189 - Vila Pirituba, São |
+ZN|Mercado Municipal|Market|Mercado Municipal - R. Vitórino Carvalho - Solar da Mantiqueira, Tremembé - SP, 12120-015|
+ZN|Mercadinho e Panificadora Migoto|Market|neto 3096 - Guedes - Rod. Álvaro Barbosa Lima - Parque Vera Cruz, Tremembé - SP, 12125-440|(12) 99174-0505
+ZN|Tremembé||São Paulo|
+ZN|Mercado Mori|Market|Mercado Mori - R. Ushikichi Kamiya, 1224 - casa 35 - Tremembé, São Paulo - SP, 02323-000|
+ZN|Fifo Pirituba|Grocery store|Fifo Pirituba - Av. Paula Ferreira, 2952 - Vila Pirituba, São Paulo - SP, 02916-000|(11) 96947-1013
